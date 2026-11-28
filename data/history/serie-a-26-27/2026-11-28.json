@@ -1,7 +1,7 @@
 {
   "leagueId": "serie-a-26-27",
   "date": "2026-11-28",
-  "fetchedAt": "2026-11-28T07:18:28Z",
+  "fetchedAt": "2026-11-28T16:45:02Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -77,6 +77,20 @@
       "rank": 5
     },
     {
+      "team": "Frosinone",
+      "played": 13,
+      "wins": 7,
+      "draws": 2,
+      "losses": 4,
+      "goalsFor": 28,
+      "goalsAgainst": 20,
+      "goalDifference": 8,
+      "points": 23,
+      "group": "2026-2027 Italian Serie A",
+      "sourceRank": 6,
+      "rank": 6
+    },
+    {
       "team": "Juventus",
       "played": 12,
       "wins": 6,
@@ -86,20 +100,6 @@
       "goalsAgainst": 12,
       "goalDifference": 7,
       "points": 21,
-      "group": "2026-2027 Italian Serie A",
-      "sourceRank": 6,
-      "rank": 6
-    },
-    {
-      "team": "Frosinone",
-      "played": 12,
-      "wins": 6,
-      "draws": 2,
-      "losses": 4,
-      "goalsFor": 25,
-      "goalsAgainst": 20,
-      "goalDifference": 5,
-      "points": 20,
       "group": "2026-2027 Italian Serie A",
       "sourceRank": 7,
       "rank": 7
@@ -231,20 +231,6 @@
       "rank": 16
     },
     {
-      "team": "Parma",
-      "played": 12,
-      "wins": 2,
-      "draws": 2,
-      "losses": 8,
-      "goalsFor": 10,
-      "goalsAgainst": 22,
-      "goalDifference": -12,
-      "points": 8,
-      "group": "2026-2027 Italian Serie A",
-      "sourceRank": 17,
-      "rank": 17
-    },
-    {
       "team": "Sassuolo",
       "played": 12,
       "wins": 2,
@@ -252,6 +238,20 @@
       "losses": 8,
       "goalsFor": 16,
       "goalsAgainst": 31,
+      "goalDifference": -15,
+      "points": 8,
+      "group": "2026-2027 Italian Serie A",
+      "sourceRank": 17,
+      "rank": 17
+    },
+    {
+      "team": "Parma",
+      "played": 13,
+      "wins": 2,
+      "draws": 2,
+      "losses": 9,
+      "goalsFor": 10,
+      "goalsAgainst": 25,
       "goalDifference": -15,
       "points": 8,
       "group": "2026-2027 Italian Serie A",

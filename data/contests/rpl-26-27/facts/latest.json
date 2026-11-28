@@ -1,12 +1,24 @@
 {
   "kind": "standings",
   "contestId": "rpl-26-27",
-  "date": "2026-11-23",
-  "fetchedAt": "2026-11-28T07:18:28Z",
+  "date": "2026-11-28",
+  "fetchedAt": "2026-11-28T16:45:03Z",
   "provider": "espn",
   "metric": "points",
   "seasonYear": 2026,
   "rows": [
+    {
+      "participantId": "zenit-st-petersburg",
+      "played": 16,
+      "wins": 11,
+      "draws": 1,
+      "losses": 4,
+      "goalsFor": 37,
+      "goalsAgainst": 19,
+      "goalDifference": 18,
+      "points": 34,
+      "rank": 1
+    },
     {
       "participantId": "dinamo-moscow",
       "played": 15,
@@ -17,18 +29,6 @@
       "goalsAgainst": 14,
       "goalDifference": 10,
       "points": 32,
-      "rank": 1
-    },
-    {
-      "participantId": "zenit-st-petersburg",
-      "played": 15,
-      "wins": 10,
-      "draws": 1,
-      "losses": 4,
-      "goalsFor": 33,
-      "goalsAgainst": 18,
-      "goalDifference": 15,
-      "points": 31,
       "rank": 2
     },
     {
@@ -57,15 +57,27 @@
     },
     {
       "participantId": "cska-moscow",
-      "played": 15,
+      "played": 16,
       "wins": 7,
       "draws": 5,
-      "losses": 3,
-      "goalsFor": 24,
-      "goalsAgainst": 18,
-      "goalDifference": 6,
+      "losses": 4,
+      "goalsFor": 25,
+      "goalsAgainst": 22,
+      "goalDifference": 3,
       "points": 26,
       "rank": 5
+    },
+    {
+      "participantId": "rubin-kazan",
+      "played": 16,
+      "wins": 6,
+      "draws": 6,
+      "losses": 4,
+      "goalsFor": 20,
+      "goalsAgainst": 19,
+      "goalDifference": 1,
+      "points": 24,
+      "rank": 6
     },
     {
       "participantId": "rostov",
@@ -77,18 +89,6 @@
       "goalsAgainst": 19,
       "goalDifference": 2,
       "points": 22,
-      "rank": 6
-    },
-    {
-      "participantId": "rubin-kazan",
-      "played": 15,
-      "wins": 5,
-      "draws": 6,
-      "losses": 4,
-      "goalsFor": 17,
-      "goalsAgainst": 19,
-      "goalDifference": -2,
-      "points": 21,
       "rank": 7
     },
     {
@@ -165,13 +165,13 @@
     },
     {
       "participantId": "akron-tolyatti",
-      "played": 15,
+      "played": 16,
       "wins": 2,
       "draws": 6,
-      "losses": 7,
+      "losses": 8,
       "goalsFor": 17,
-      "goalsAgainst": 27,
-      "goalDifference": -10,
+      "goalsAgainst": 30,
+      "goalDifference": -13,
       "points": 12,
       "rank": 14
     },
@@ -200,6 +200,6 @@
       "rank": 16
     }
   ],
-  "tour": 15,
-  "tourStatus": "final"
+  "tour": 16,
+  "tourStatus": "in_progress"
 }
