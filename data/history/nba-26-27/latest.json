@@ -1,22 +1,11 @@
 {
   "leagueId": "nba-26-27",
-  "date": "2026-11-28",
-  "fetchedAt": "2026-11-28T16:45:04Z",
+  "date": "2026-11-29",
+  "fetchedAt": "2026-11-29T06:51:35Z",
   "source": "espn",
   "metric": "wins",
   "seasonYear": 2027,
   "standings": [
-    {
-      "team": "Philadelphia 76ers",
-      "wins": 16,
-      "losses": 4,
-      "goalDifference": 64,
-      "winPercent": 0.8,
-      "playoffSeed": 1,
-      "group": "Eastern Conference",
-      "sourceRank": 1,
-      "rank": 1
-    },
     {
       "team": "San Antonio Spurs",
       "wins": 16,
@@ -26,7 +15,7 @@
       "playoffSeed": 1,
       "group": "Western Conference",
       "sourceRank": 1,
-      "rank": 2
+      "rank": 1
     },
     {
       "team": "Los Angeles Lakers",
@@ -37,13 +26,24 @@
       "playoffSeed": 2,
       "group": "Western Conference",
       "sourceRank": 2,
+      "rank": 2
+    },
+    {
+      "team": "Philadelphia 76ers",
+      "wins": 16,
+      "losses": 5,
+      "goalDifference": 26,
+      "winPercent": 0.7619048,
+      "playoffSeed": 1,
+      "group": "Eastern Conference",
+      "sourceRank": 1,
       "rank": 3
     },
     {
-      "team": "Memphis Grizzlies",
+      "team": "Houston Rockets",
       "wins": 15,
       "losses": 5,
-      "goalDifference": 183,
+      "goalDifference": 192,
       "winPercent": 0.75,
       "playoffSeed": 3,
       "group": "Western Conference",
@@ -51,11 +51,11 @@
       "rank": 4
     },
     {
-      "team": "Houston Rockets",
-      "wins": 14,
+      "team": "Memphis Grizzlies",
+      "wins": 15,
       "losses": 5,
-      "goalDifference": 154,
-      "winPercent": 0.7368421,
+      "goalDifference": 183,
+      "winPercent": 0.75,
       "playoffSeed": 4,
       "group": "Western Conference",
       "sourceRank": 4,
@@ -161,10 +161,10 @@
       "rank": 14
     },
     {
-      "team": "Oklahoma City Thunder",
+      "team": "Golden State Warriors",
       "wins": 10,
       "losses": 9,
-      "goalDifference": 50,
+      "goalDifference": -17,
       "winPercent": 0.5263158,
       "playoffSeed": 9,
       "group": "Western Conference",
@@ -172,11 +172,11 @@
       "rank": 15
     },
     {
-      "team": "Golden State Warriors",
+      "team": "Oklahoma City Thunder",
       "wins": 10,
-      "losses": 9,
-      "goalDifference": -17,
-      "winPercent": 0.5263158,
+      "losses": 10,
+      "goalDifference": 42,
+      "winPercent": 0.5,
       "playoffSeed": 10,
       "group": "Western Conference",
       "sourceRank": 10,
@@ -206,10 +206,10 @@
     },
     {
       "team": "Orlando Magic",
-      "wins": 7,
+      "wins": 8,
       "losses": 10,
-      "goalDifference": -84,
-      "winPercent": 0.4117647,
+      "goalDifference": -59,
+      "winPercent": 0.44444445,
       "playoffSeed": 8,
       "group": "Eastern Conference",
       "sourceRank": 8,
@@ -227,10 +227,10 @@
       "rank": 20
     },
     {
-      "team": "Washington Wizards",
+      "team": "Chicago Bulls",
       "wins": 7,
       "losses": 12,
-      "goalDifference": -106,
+      "goalDifference": -110,
       "winPercent": 0.36842105,
       "playoffSeed": 10,
       "group": "Eastern Conference",
@@ -238,11 +238,11 @@
       "rank": 21
     },
     {
-      "team": "Chicago Bulls",
-      "wins": 6,
-      "losses": 12,
-      "goalDifference": -111,
-      "winPercent": 0.33333334,
+      "team": "Washington Wizards",
+      "wins": 7,
+      "losses": 13,
+      "goalDifference": -131,
+      "winPercent": 0.35,
       "playoffSeed": 11,
       "group": "Eastern Conference",
       "sourceRank": 11,
@@ -251,9 +251,9 @@
     {
       "team": "Indiana Pacers",
       "wins": 6,
-      "losses": 13,
-      "goalDifference": -84,
-      "winPercent": 0.31578946,
+      "losses": 14,
+      "goalDifference": -85,
+      "winPercent": 0.3,
       "playoffSeed": 12,
       "group": "Eastern Conference",
       "sourceRank": 12,
@@ -271,21 +271,21 @@
       "rank": 24
     },
     {
-      "team": "Charlotte Hornets",
-      "wins": 4,
-      "losses": 13,
-      "goalDifference": -166,
-      "winPercent": 0.23529412,
+      "team": "Brooklyn Nets",
+      "wins": 5,
+      "losses": 14,
+      "goalDifference": -160,
+      "winPercent": 0.2631579,
       "playoffSeed": 13,
       "group": "Eastern Conference",
       "sourceRank": 13,
       "rank": 25
     },
     {
-      "team": "Brooklyn Nets",
+      "team": "Charlotte Hornets",
       "wins": 4,
       "losses": 14,
-      "goalDifference": -162,
+      "goalDifference": -168,
       "winPercent": 0.22222222,
       "playoffSeed": 14,
       "group": "Eastern Conference",
@@ -315,6 +315,17 @@
       "rank": 28
     },
     {
+      "team": "Milwaukee Bucks",
+      "wins": 3,
+      "losses": 18,
+      "goalDifference": -219,
+      "winPercent": 0.14285715,
+      "playoffSeed": 15,
+      "group": "Eastern Conference",
+      "sourceRank": 15,
+      "rank": 29
+    },
+    {
       "team": "Sacramento Kings",
       "wins": 2,
       "losses": 16,
@@ -322,17 +333,6 @@
       "winPercent": 0.11111111,
       "playoffSeed": 15,
       "group": "Western Conference",
-      "sourceRank": 15,
-      "rank": 29
-    },
-    {
-      "team": "Milwaukee Bucks",
-      "wins": 2,
-      "losses": 18,
-      "goalDifference": -227,
-      "winPercent": 0.1,
-      "playoffSeed": 15,
-      "group": "Eastern Conference",
       "sourceRank": 15,
       "rank": 30
     }

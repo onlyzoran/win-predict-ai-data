@@ -1,7 +1,7 @@
 {
   "leagueId": "bundesliga-26-27",
-  "date": "2026-11-28",
-  "fetchedAt": "2026-11-28T16:45:03Z",
+  "date": "2026-11-29",
+  "fetchedAt": "2026-11-29T06:51:34Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -92,17 +92,31 @@
     },
     {
       "team": "Eintracht Frankfurt",
-      "played": 10,
+      "played": 11,
       "wins": 4,
-      "draws": 3,
+      "draws": 4,
       "losses": 3,
-      "goalsFor": 16,
-      "goalsAgainst": 20,
+      "goalsFor": 18,
+      "goalsAgainst": 22,
       "goalDifference": -4,
-      "points": 15,
+      "points": 16,
       "group": "2026-27 German Bundesliga",
       "sourceRank": 7,
       "rank": 7
+    },
+    {
+      "team": "VfB Stuttgart",
+      "played": 11,
+      "wins": 4,
+      "draws": 2,
+      "losses": 5,
+      "goalsFor": 17,
+      "goalsAgainst": 17,
+      "goalDifference": 0,
+      "points": 14,
+      "group": "2026-27 German Bundesliga",
+      "sourceRank": 8,
+      "rank": 8
     },
     {
       "team": "FC Cologne",
@@ -115,8 +129,8 @@
       "goalDifference": 1,
       "points": 13,
       "group": "2026-27 German Bundesliga",
-      "sourceRank": 8,
-      "rank": 8
+      "sourceRank": 9,
+      "rank": 9
     },
     {
       "team": "SC Paderborn 07",
@@ -126,20 +140,6 @@
       "losses": 4,
       "goalsFor": 16,
       "goalsAgainst": 16,
-      "goalDifference": 0,
-      "points": 13,
-      "group": "2026-27 German Bundesliga",
-      "sourceRank": 9,
-      "rank": 9
-    },
-    {
-      "team": "VfB Stuttgart",
-      "played": 10,
-      "wins": 4,
-      "draws": 1,
-      "losses": 5,
-      "goalsFor": 15,
-      "goalsAgainst": 15,
       "goalDifference": 0,
       "points": 13,
       "group": "2026-27 German Bundesliga",

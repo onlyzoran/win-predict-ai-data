@@ -1,8 +1,8 @@
 {
   "kind": "standings",
   "contestId": "rpl-26-27",
-  "date": "2026-11-28",
-  "fetchedAt": "2026-11-28T16:45:03Z",
+  "date": "2026-11-29",
+  "fetchedAt": "2026-11-29T06:51:34Z",
   "provider": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -80,6 +80,18 @@
       "rank": 6
     },
     {
+      "participantId": "fc-baltika-kaliningrad",
+      "played": 16,
+      "wins": 6,
+      "draws": 5,
+      "losses": 5,
+      "goalsFor": 20,
+      "goalsAgainst": 15,
+      "goalDifference": 5,
+      "points": 23,
+      "rank": 7
+    },
+    {
       "participantId": "rostov",
       "played": 15,
       "wins": 6,
@@ -89,18 +101,6 @@
       "goalsAgainst": 19,
       "goalDifference": 2,
       "points": 22,
-      "rank": 7
-    },
-    {
-      "participantId": "fc-baltika-kaliningrad",
-      "played": 15,
-      "wins": 5,
-      "draws": 5,
-      "losses": 5,
-      "goalsFor": 19,
-      "goalsAgainst": 15,
-      "goalDifference": 4,
-      "points": 20,
       "rank": 8
     },
     {
@@ -116,18 +116,6 @@
       "rank": 9
     },
     {
-      "participantId": "akhmat-grozny",
-      "played": 15,
-      "wins": 4,
-      "draws": 5,
-      "losses": 6,
-      "goalsFor": 18,
-      "goalsAgainst": 20,
-      "goalDifference": -2,
-      "points": 17,
-      "rank": 10
-    },
-    {
       "participantId": "gazovik-orenburg",
       "played": 15,
       "wins": 3,
@@ -136,6 +124,18 @@
       "goalsFor": 14,
       "goalsAgainst": 16,
       "goalDifference": -2,
+      "points": 17,
+      "rank": 10
+    },
+    {
+      "participantId": "akhmat-grozny",
+      "played": 16,
+      "wins": 4,
+      "draws": 5,
+      "losses": 7,
+      "goalsFor": 18,
+      "goalsAgainst": 21,
+      "goalDifference": -3,
       "points": 17,
       "rank": 11
     },
