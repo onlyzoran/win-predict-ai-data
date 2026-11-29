@@ -2,7 +2,7 @@
   "kind": "standings",
   "contestId": "rpl-26-27",
   "date": "2026-11-29",
-  "fetchedAt": "2026-11-29T06:51:34Z",
+  "fetchedAt": "2026-11-29T16:51:06Z",
   "provider": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -21,14 +21,14 @@
     },
     {
       "participantId": "dinamo-moscow",
-      "played": 15,
+      "played": 16,
       "wins": 10,
-      "draws": 2,
+      "draws": 3,
       "losses": 3,
       "goalsFor": 24,
       "goalsAgainst": 14,
       "goalDifference": 10,
-      "points": 32,
+      "points": 33,
       "rank": 2
     },
     {
@@ -45,14 +45,14 @@
     },
     {
       "participantId": "krasnodar",
-      "played": 15,
+      "played": 16,
       "wins": 7,
-      "draws": 6,
+      "draws": 7,
       "losses": 2,
-      "goalsFor": 26,
-      "goalsAgainst": 19,
+      "goalsFor": 27,
+      "goalsAgainst": 20,
       "goalDifference": 7,
-      "points": 27,
+      "points": 28,
       "rank": 4
     },
     {
@@ -93,39 +93,27 @@
     },
     {
       "participantId": "rostov",
-      "played": 15,
+      "played": 16,
       "wins": 6,
-      "draws": 4,
+      "draws": 5,
       "losses": 5,
-      "goalsFor": 21,
-      "goalsAgainst": 19,
+      "goalsFor": 22,
+      "goalsAgainst": 20,
       "goalDifference": 2,
-      "points": 22,
+      "points": 23,
       "rank": 8
     },
     {
       "participantId": "krylia-sovetov",
-      "played": 15,
+      "played": 16,
       "wins": 4,
-      "draws": 6,
+      "draws": 7,
       "losses": 5,
       "goalsFor": 19,
       "goalsAgainst": 23,
       "goalDifference": -4,
-      "points": 18,
+      "points": 19,
       "rank": 9
-    },
-    {
-      "participantId": "gazovik-orenburg",
-      "played": 15,
-      "wins": 3,
-      "draws": 8,
-      "losses": 4,
-      "goalsFor": 14,
-      "goalsAgainst": 16,
-      "goalDifference": -2,
-      "points": 17,
-      "rank": 10
     },
     {
       "participantId": "akhmat-grozny",
@@ -135,6 +123,18 @@
       "losses": 7,
       "goalsFor": 18,
       "goalsAgainst": 21,
+      "goalDifference": -3,
+      "points": 17,
+      "rank": 10
+    },
+    {
+      "participantId": "gazovik-orenburg",
+      "played": 16,
+      "wins": 3,
+      "draws": 8,
+      "losses": 5,
+      "goalsFor": 15,
+      "goalsAgainst": 18,
       "goalDifference": -3,
       "points": 17,
       "rank": 11
@@ -152,6 +152,18 @@
       "rank": 12
     },
     {
+      "participantId": "rodina-moscow",
+      "played": 16,
+      "wins": 4,
+      "draws": 3,
+      "losses": 9,
+      "goalsFor": 17,
+      "goalsAgainst": 31,
+      "goalDifference": -14,
+      "points": 15,
+      "rank": 13
+    },
+    {
       "participantId": "lokomotiv-moscow",
       "played": 15,
       "wins": 3,
@@ -161,7 +173,7 @@
       "goalsAgainst": 21,
       "goalDifference": -4,
       "points": 14,
-      "rank": 13
+      "rank": 14
     },
     {
       "participantId": "akron-tolyatti",
@@ -172,18 +184,6 @@
       "goalsFor": 17,
       "goalsAgainst": 30,
       "goalDifference": -13,
-      "points": 12,
-      "rank": 14
-    },
-    {
-      "participantId": "rodina-moscow",
-      "played": 15,
-      "wins": 3,
-      "draws": 3,
-      "losses": 9,
-      "goalsFor": 15,
-      "goalsAgainst": 30,
-      "goalDifference": -15,
       "points": 12,
       "rank": 15
     },
