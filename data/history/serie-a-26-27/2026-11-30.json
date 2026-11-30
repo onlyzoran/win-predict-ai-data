@@ -1,7 +1,7 @@
 {
   "leagueId": "serie-a-26-27",
   "date": "2026-11-30",
-  "fetchedAt": "2026-11-30T07:36:03Z",
+  "fetchedAt": "2026-11-30T21:03:47Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -133,6 +133,20 @@
       "rank": 9
     },
     {
+      "team": "Atalanta",
+      "played": 13,
+      "wins": 5,
+      "draws": 3,
+      "losses": 5,
+      "goalsFor": 23,
+      "goalsAgainst": 25,
+      "goalDifference": -2,
+      "points": 18,
+      "group": "2026-2027 Italian Serie A",
+      "sourceRank": 10,
+      "rank": 10
+    },
+    {
       "team": "Genoa",
       "played": 13,
       "wins": 5,
@@ -143,8 +157,8 @@
       "goalDifference": -7,
       "points": 16,
       "group": "2026-2027 Italian Serie A",
-      "sourceRank": 11,
-      "rank": 10
+      "sourceRank": 12,
+      "rank": 11
     },
     {
       "team": "Cagliari",
@@ -157,21 +171,7 @@
       "goalDifference": -7,
       "points": 16,
       "group": "2026-2027 Italian Serie A",
-      "sourceRank": 10,
-      "rank": 11
-    },
-    {
-      "team": "Atalanta",
-      "played": 12,
-      "wins": 4,
-      "draws": 3,
-      "losses": 5,
-      "goalsFor": 21,
-      "goalsAgainst": 24,
-      "goalDifference": -3,
-      "points": 15,
-      "group": "2026-2027 Italian Serie A",
-      "sourceRank": 12,
+      "sourceRank": 11,
       "rank": 12
     },
     {
@@ -199,21 +199,21 @@
       "goalDifference": -9,
       "points": 10,
       "group": "2026-2027 Italian Serie A",
-      "sourceRank": 15,
+      "sourceRank": 14,
       "rank": 14
     },
     {
       "team": "Lecce",
-      "played": 12,
+      "played": 13,
       "wins": 3,
       "draws": 1,
-      "losses": 8,
-      "goalsFor": 12,
-      "goalsAgainst": 25,
-      "goalDifference": -13,
+      "losses": 9,
+      "goalsFor": 13,
+      "goalsAgainst": 27,
+      "goalDifference": -14,
       "points": 10,
       "group": "2026-2027 Italian Serie A",
-      "sourceRank": 14,
+      "sourceRank": 15,
       "rank": 15
     },
     {

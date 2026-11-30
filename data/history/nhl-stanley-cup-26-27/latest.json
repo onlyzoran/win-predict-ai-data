@@ -1,7 +1,7 @@
 {
   "leagueId": "nhl-stanley-cup-26-27",
   "date": "2026-11-30",
-  "fetchedAt": "2026-11-30T07:36:04Z",
+  "fetchedAt": "2026-11-30T21:03:48Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2027,
@@ -46,6 +46,19 @@
       "rank": 3
     },
     {
+      "team": "Ottawa Senators",
+      "played": 29,
+      "wins": 18,
+      "losses": 8,
+      "otLosses": 3,
+      "goalDifference": 12,
+      "points": 39,
+      "playoffSeed": 2,
+      "group": "Eastern Conference",
+      "sourceRank": 2,
+      "rank": 4
+    },
+    {
       "team": "New Jersey Devils",
       "played": 27,
       "wins": 19,
@@ -53,10 +66,10 @@
       "otLosses": 0,
       "goalDifference": 20,
       "points": 38,
-      "playoffSeed": 2,
+      "playoffSeed": 3,
       "group": "Eastern Conference",
-      "sourceRank": 2,
-      "rank": 4
+      "sourceRank": 3,
+      "rank": 5
     },
     {
       "team": "Vegas Golden Knights",
@@ -68,19 +81,6 @@
       "points": 37,
       "playoffSeed": 3,
       "group": "Western Conference",
-      "sourceRank": 3,
-      "rank": 5
-    },
-    {
-      "team": "Ottawa Senators",
-      "played": 28,
-      "wins": 17,
-      "losses": 8,
-      "otLosses": 3,
-      "goalDifference": 11,
-      "points": 37,
-      "playoffSeed": 3,
-      "group": "Eastern Conference",
       "sourceRank": 3,
       "rank": 6
     },
@@ -118,22 +118,22 @@
       "otLosses": 2,
       "goalDifference": 8,
       "points": 34,
-      "playoffSeed": 6,
+      "playoffSeed": 5,
       "group": "Western Conference",
-      "sourceRank": 6,
+      "sourceRank": 5,
       "rank": 9
     },
     {
       "team": "Nashville Predators",
-      "played": 26,
+      "played": 27,
       "wins": 14,
-      "losses": 6,
+      "losses": 7,
       "otLosses": 6,
-      "goalDifference": 4,
+      "goalDifference": 3,
       "points": 34,
-      "playoffSeed": 5,
+      "playoffSeed": 6,
       "group": "Western Conference",
-      "sourceRank": 5,
+      "sourceRank": 6,
       "rank": 10
     },
     {
