@@ -1,8 +1,8 @@
 {
   "kind": "standings",
   "contestId": "rpl-26-27",
-  "date": "2026-11-29",
-  "fetchedAt": "2026-11-29T16:51:06Z",
+  "date": "2026-11-30",
+  "fetchedAt": "2026-11-30T07:36:03Z",
   "provider": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -116,6 +116,18 @@
       "rank": 9
     },
     {
+      "participantId": "lokomotiv-moscow",
+      "played": 16,
+      "wins": 4,
+      "draws": 5,
+      "losses": 7,
+      "goalsFor": 19,
+      "goalsAgainst": 22,
+      "goalDifference": -3,
+      "points": 17,
+      "rank": 10
+    },
+    {
       "participantId": "akhmat-grozny",
       "played": 16,
       "wins": 4,
@@ -125,7 +137,7 @@
       "goalsAgainst": 21,
       "goalDifference": -3,
       "points": 17,
-      "rank": 10
+      "rank": 11
     },
     {
       "participantId": "gazovik-orenburg",
@@ -137,19 +149,19 @@
       "goalsAgainst": 18,
       "goalDifference": -3,
       "points": 17,
-      "rank": 11
+      "rank": 12
     },
     {
       "participantId": "dynamo-makhachkala",
-      "played": 15,
+      "played": 16,
       "wins": 5,
       "draws": 2,
-      "losses": 8,
-      "goalsFor": 18,
-      "goalsAgainst": 27,
-      "goalDifference": -9,
+      "losses": 9,
+      "goalsFor": 19,
+      "goalsAgainst": 29,
+      "goalDifference": -10,
       "points": 17,
-      "rank": 12
+      "rank": 13
     },
     {
       "participantId": "rodina-moscow",
@@ -161,18 +173,6 @@
       "goalsAgainst": 31,
       "goalDifference": -14,
       "points": 15,
-      "rank": 13
-    },
-    {
-      "participantId": "lokomotiv-moscow",
-      "played": 15,
-      "wins": 3,
-      "draws": 5,
-      "losses": 7,
-      "goalsFor": 17,
-      "goalsAgainst": 21,
-      "goalDifference": -4,
-      "points": 14,
       "rank": 14
     },
     {

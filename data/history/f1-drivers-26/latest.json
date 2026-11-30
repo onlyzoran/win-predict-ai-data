@@ -1,70 +1,70 @@
 {
   "leagueId": "f1-drivers-26",
-  "date": "2026-11-29",
-  "fetchedAt": "2026-11-29T16:51:07Z",
+  "date": "2026-11-30",
+  "fetchedAt": "2026-11-30T07:36:05Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
   "standings": [
     {
       "team": "Kimi Antonelli",
-      "points": 402,
+      "points": 427,
       "group": "Driver Standings",
       "sourceRank": 1,
       "rank": 1
     },
     {
       "team": "Max Verstappen",
-      "points": 304,
+      "points": 316,
       "group": "Driver Standings",
       "sourceRank": 2,
       "rank": 2
     },
     {
-      "team": "Lewis Hamilton",
-      "points": 267,
+      "team": "George Russell",
+      "points": 282,
       "group": "Driver Standings",
       "sourceRank": 3,
       "rank": 3
     },
     {
-      "team": "George Russell",
-      "points": 264,
+      "team": "Lewis Hamilton",
+      "points": 275,
       "group": "Driver Standings",
       "sourceRank": 4,
       "rank": 4
     },
     {
       "team": "Lando Norris",
-      "points": 264,
+      "points": 274,
       "group": "Driver Standings",
       "sourceRank": 5,
       "rank": 5
     },
     {
       "team": "Charles Leclerc",
-      "points": 250,
+      "points": 256,
       "group": "Driver Standings",
       "sourceRank": 6,
       "rank": 6
     },
     {
       "team": "Oscar Piastri",
-      "points": 167,
+      "points": 182,
       "group": "Driver Standings",
       "sourceRank": 7,
       "rank": 7
     },
     {
       "team": "Isack Hadjar",
-      "points": 122,
+      "points": 126,
       "group": "Driver Standings",
       "sourceRank": 8,
       "rank": 8
     },
     {
       "team": "Liam Lawson",
-      "points": 89,
+      "points": 91,
       "group": "Driver Standings",
       "sourceRank": 9,
       "rank": 9
@@ -99,7 +99,7 @@
     },
     {
       "team": "Gabriel Bortoleto",
-      "points": 14,
+      "points": 15,
       "group": "Driver Standings",
       "sourceRank": 14,
       "rank": 14

@@ -1,7 +1,7 @@
 {
   "leagueId": "serie-a-26-27",
-  "date": "2026-11-29",
-  "fetchedAt": "2026-11-29T16:51:06Z",
+  "date": "2026-11-30",
+  "fetchedAt": "2026-11-30T07:36:03Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -21,6 +21,20 @@
       "rank": 1
     },
     {
+      "team": "AS Roma",
+      "played": 13,
+      "wins": 10,
+      "draws": 3,
+      "losses": 0,
+      "goalsFor": 40,
+      "goalsAgainst": 11,
+      "goalDifference": 29,
+      "points": 33,
+      "group": "2026-2027 Italian Serie A",
+      "sourceRank": 2,
+      "rank": 2
+    },
+    {
       "team": "Internazionale",
       "played": 13,
       "wins": 10,
@@ -31,22 +45,22 @@
       "goalDifference": 19,
       "points": 32,
       "group": "2026-2027 Italian Serie A",
-      "sourceRank": 2,
-      "rank": 2
-    },
-    {
-      "team": "AS Roma",
-      "played": 12,
-      "wins": 9,
-      "draws": 3,
-      "losses": 0,
-      "goalsFor": 36,
-      "goalsAgainst": 11,
-      "goalDifference": 25,
-      "points": 30,
-      "group": "2026-2027 Italian Serie A",
       "sourceRank": 3,
       "rank": 3
+    },
+    {
+      "team": "Como",
+      "played": 13,
+      "wins": 9,
+      "draws": 2,
+      "losses": 2,
+      "goalsFor": 23,
+      "goalsAgainst": 10,
+      "goalDifference": 13,
+      "points": 29,
+      "group": "2026-2027 Italian Serie A",
+      "sourceRank": 4,
+      "rank": 4
     },
     {
       "team": "AC Milan",
@@ -58,20 +72,6 @@
       "goalsAgainst": 14,
       "goalDifference": 14,
       "points": 27,
-      "group": "2026-2027 Italian Serie A",
-      "sourceRank": 4,
-      "rank": 4
-    },
-    {
-      "team": "Como",
-      "played": 12,
-      "wins": 8,
-      "draws": 2,
-      "losses": 2,
-      "goalsFor": 20,
-      "goalsAgainst": 10,
-      "goalDifference": 10,
-      "points": 26,
       "group": "2026-2027 Italian Serie A",
       "sourceRank": 5,
       "rank": 5
@@ -92,13 +92,13 @@
     },
     {
       "team": "Juventus",
-      "played": 12,
+      "played": 13,
       "wins": 6,
       "draws": 3,
-      "losses": 3,
+      "losses": 4,
       "goalsFor": 19,
-      "goalsAgainst": 12,
-      "goalDifference": 7,
+      "goalsAgainst": 15,
+      "goalDifference": 4,
       "points": 21,
       "group": "2026-2027 Italian Serie A",
       "sourceRank": 7,
@@ -190,16 +190,16 @@
     },
     {
       "team": "Monza",
-      "played": 12,
+      "played": 13,
       "wins": 3,
       "draws": 1,
-      "losses": 8,
+      "losses": 9,
       "goalsFor": 20,
-      "goalsAgainst": 25,
-      "goalDifference": -5,
+      "goalsAgainst": 29,
+      "goalDifference": -9,
       "points": 10,
       "group": "2026-2027 Italian Serie A",
-      "sourceRank": 14,
+      "sourceRank": 15,
       "rank": 14
     },
     {
@@ -213,7 +213,7 @@
       "goalDifference": -13,
       "points": 10,
       "group": "2026-2027 Italian Serie A",
-      "sourceRank": 15,
+      "sourceRank": 14,
       "rank": 15
     },
     {

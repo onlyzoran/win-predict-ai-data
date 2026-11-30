@@ -1,7 +1,7 @@
 {
   "leagueId": "nhl-stanley-cup-26-27",
-  "date": "2026-11-29",
-  "fetchedAt": "2026-11-29T16:51:06Z",
+  "date": "2026-11-30",
+  "fetchedAt": "2026-11-30T07:36:04Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2027,
@@ -21,11 +21,11 @@
     },
     {
       "team": "Minnesota Wild",
-      "played": 28,
+      "played": 29,
       "wins": 18,
-      "losses": 4,
+      "losses": 5,
       "otLosses": 6,
-      "goalDifference": 35,
+      "goalDifference": 34,
       "points": 42,
       "playoffSeed": 1,
       "group": "Western Conference",
@@ -137,6 +137,19 @@
       "rank": 10
     },
     {
+      "team": "Boston Bruins",
+      "played": 26,
+      "wins": 16,
+      "losses": 9,
+      "otLosses": 1,
+      "goalDifference": 19,
+      "points": 33,
+      "playoffSeed": 5,
+      "group": "Eastern Conference",
+      "sourceRank": 5,
+      "rank": 11
+    },
+    {
       "team": "Florida Panthers",
       "played": 27,
       "wins": 15,
@@ -144,10 +157,10 @@
       "otLosses": 3,
       "goalDifference": 7,
       "points": 33,
-      "playoffSeed": 5,
+      "playoffSeed": 6,
       "group": "Eastern Conference",
-      "sourceRank": 5,
-      "rank": 11
+      "sourceRank": 6,
+      "rank": 12
     },
     {
       "team": "Winnipeg Jets",
@@ -160,7 +173,7 @@
       "playoffSeed": 7,
       "group": "Western Conference",
       "sourceRank": 7,
-      "rank": 12
+      "rank": 13
     },
     {
       "team": "Montreal Canadiens",
@@ -170,19 +183,6 @@
       "otLosses": 4,
       "goalDifference": -5,
       "points": 32,
-      "playoffSeed": 6,
-      "group": "Eastern Conference",
-      "sourceRank": 6,
-      "rank": 13
-    },
-    {
-      "team": "Boston Bruins",
-      "played": 25,
-      "wins": 15,
-      "losses": 9,
-      "otLosses": 1,
-      "goalDifference": 18,
-      "points": 31,
       "playoffSeed": 7,
       "group": "Eastern Conference",
       "sourceRank": 7,
@@ -339,10 +339,23 @@
       "otLosses": 2,
       "goalDifference": -25,
       "points": 24,
+      "playoffSeed": 14,
+      "group": "Western Conference",
+      "sourceRank": 14,
+      "rank": 26
+    },
+    {
+      "team": "Chicago Blackhawks",
+      "played": 27,
+      "wins": 11,
+      "losses": 14,
+      "otLosses": 2,
+      "goalDifference": -28,
+      "points": 24,
       "playoffSeed": 13,
       "group": "Western Conference",
       "sourceRank": 13,
-      "rank": 26
+      "rank": 27
     },
     {
       "team": "Detroit Red Wings",
@@ -355,7 +368,7 @@
       "playoffSeed": 14,
       "group": "Eastern Conference",
       "sourceRank": 14,
-      "rank": 27
+      "rank": 28
     },
     {
       "team": "Los Angeles Kings",
@@ -364,19 +377,6 @@
       "losses": 12,
       "otLosses": 2,
       "goalDifference": -8,
-      "points": 22,
-      "playoffSeed": 14,
-      "group": "Western Conference",
-      "sourceRank": 14,
-      "rank": 28
-    },
-    {
-      "team": "Chicago Blackhawks",
-      "played": 26,
-      "wins": 10,
-      "losses": 14,
-      "otLosses": 2,
-      "goalDifference": -29,
       "points": 22,
       "playoffSeed": 15,
       "group": "Western Conference",
@@ -411,12 +411,12 @@
     },
     {
       "team": "Vancouver Canucks",
-      "played": 28,
+      "played": 29,
       "wins": 6,
       "losses": 21,
-      "otLosses": 1,
-      "goalDifference": -47,
-      "points": 13,
+      "otLosses": 2,
+      "goalDifference": -48,
+      "points": 14,
       "playoffSeed": 16,
       "group": "Western Conference",
       "sourceRank": 16,
