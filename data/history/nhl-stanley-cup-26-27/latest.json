@@ -1,19 +1,19 @@
 {
   "leagueId": "nhl-stanley-cup-26-27",
-  "date": "2026-11-30",
-  "fetchedAt": "2026-11-30T21:03:48Z",
+  "date": "2026-12-01",
+  "fetchedAt": "2026-12-01T15:29:18Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2027,
   "standings": [
     {
       "team": "Carolina Hurricanes",
-      "played": 26,
-      "wins": 20,
+      "played": 27,
+      "wins": 21,
       "losses": 3,
       "otLosses": 3,
-      "goalDifference": 48,
-      "points": 43,
+      "goalDifference": 53,
+      "points": 45,
       "playoffSeed": 1,
       "group": "Eastern Conference",
       "sourceRank": 1,
@@ -163,13 +163,13 @@
       "rank": 12
     },
     {
-      "team": "Winnipeg Jets",
-      "played": 28,
-      "wins": 14,
-      "losses": 10,
-      "otLosses": 4,
-      "goalDifference": -2,
-      "points": 32,
+      "team": "Utah Mammoth",
+      "played": 29,
+      "wins": 15,
+      "losses": 11,
+      "otLosses": 3,
+      "goalDifference": -3,
+      "points": 33,
       "playoffSeed": 7,
       "group": "Western Conference",
       "sourceRank": 7,
@@ -177,16 +177,29 @@
     },
     {
       "team": "Montreal Canadiens",
-      "played": 27,
+      "played": 28,
       "wins": 14,
       "losses": 9,
-      "otLosses": 4,
-      "goalDifference": -5,
-      "points": 32,
+      "otLosses": 5,
+      "goalDifference": -6,
+      "points": 33,
       "playoffSeed": 7,
       "group": "Eastern Conference",
       "sourceRank": 7,
       "rank": 14
+    },
+    {
+      "team": "Winnipeg Jets",
+      "played": 29,
+      "wins": 14,
+      "losses": 11,
+      "otLosses": 4,
+      "goalDifference": -3,
+      "points": 32,
+      "playoffSeed": 8,
+      "group": "Western Conference",
+      "sourceRank": 8,
+      "rank": 15
     },
     {
       "team": "New York Islanders",
@@ -199,7 +212,7 @@
       "playoffSeed": 8,
       "group": "Eastern Conference",
       "sourceRank": 8,
-      "rank": 15
+      "rank": 16
     },
     {
       "team": "St. Louis Blues",
@@ -209,19 +222,6 @@
       "otLosses": 3,
       "goalDifference": 3,
       "points": 31,
-      "playoffSeed": 8,
-      "group": "Western Conference",
-      "sourceRank": 8,
-      "rank": 16
-    },
-    {
-      "team": "Utah Mammoth",
-      "played": 28,
-      "wins": 14,
-      "losses": 11,
-      "otLosses": 3,
-      "goalDifference": -4,
-      "points": 31,
       "playoffSeed": 9,
       "group": "Western Conference",
       "sourceRank": 9,
@@ -229,11 +229,11 @@
     },
     {
       "team": "New York Rangers",
-      "played": 26,
+      "played": 27,
       "wins": 14,
-      "losses": 11,
+      "losses": 12,
       "otLosses": 1,
-      "goalDifference": 2,
+      "goalDifference": -3,
       "points": 29,
       "playoffSeed": 9,
       "group": "Eastern Conference",
@@ -254,6 +254,19 @@
       "rank": 19
     },
     {
+      "team": "Toronto Maple Leafs",
+      "played": 29,
+      "wins": 11,
+      "losses": 14,
+      "otLosses": 4,
+      "goalDifference": -8,
+      "points": 26,
+      "playoffSeed": 11,
+      "group": "Eastern Conference",
+      "sourceRank": 11,
+      "rank": 20
+    },
+    {
       "team": "Buffalo Sabres",
       "played": 26,
       "wins": 11,
@@ -264,20 +277,33 @@
       "playoffSeed": 10,
       "group": "Eastern Conference",
       "sourceRank": 10,
-      "rank": 20
+      "rank": 21
     },
     {
       "team": "Philadelphia Flyers",
-      "played": 29,
+      "played": 30,
       "wins": 10,
-      "losses": 13,
+      "losses": 14,
       "otLosses": 6,
-      "goalDifference": -23,
+      "goalDifference": -24,
+      "points": 26,
+      "playoffSeed": 12,
+      "group": "Eastern Conference",
+      "sourceRank": 12,
+      "rank": 22
+    },
+    {
+      "team": "Chicago Blackhawks",
+      "played": 28,
+      "wins": 12,
+      "losses": 14,
+      "otLosses": 2,
+      "goalDifference": -27,
       "points": 26,
       "playoffSeed": 11,
-      "group": "Eastern Conference",
+      "group": "Western Conference",
       "sourceRank": 11,
-      "rank": 21
+      "rank": 23
     },
     {
       "team": "San Jose Sharks",
@@ -287,10 +313,10 @@
       "otLosses": 2,
       "goalDifference": -30,
       "points": 26,
-      "playoffSeed": 11,
+      "playoffSeed": 12,
       "group": "Western Conference",
-      "sourceRank": 11,
-      "rank": 22
+      "sourceRank": 12,
+      "rank": 24
     },
     {
       "team": "Anaheim Ducks",
@@ -300,10 +326,10 @@
       "otLosses": 1,
       "goalDifference": -2,
       "points": 25,
-      "playoffSeed": 12,
+      "playoffSeed": 13,
       "group": "Western Conference",
-      "sourceRank": 12,
-      "rank": 23
+      "sourceRank": 13,
+      "rank": 25
     },
     {
       "team": "Washington Capitals",
@@ -313,23 +339,10 @@
       "otLosses": 0,
       "goalDifference": -5,
       "points": 24,
-      "playoffSeed": 12,
-      "group": "Eastern Conference",
-      "sourceRank": 12,
-      "rank": 24
-    },
-    {
-      "team": "Toronto Maple Leafs",
-      "played": 28,
-      "wins": 10,
-      "losses": 14,
-      "otLosses": 4,
-      "goalDifference": -9,
-      "points": 24,
       "playoffSeed": 13,
       "group": "Eastern Conference",
       "sourceRank": 13,
-      "rank": 25
+      "rank": 26
     },
     {
       "team": "Calgary Flames",
@@ -342,19 +355,6 @@
       "playoffSeed": 14,
       "group": "Western Conference",
       "sourceRank": 14,
-      "rank": 26
-    },
-    {
-      "team": "Chicago Blackhawks",
-      "played": 27,
-      "wins": 11,
-      "losses": 14,
-      "otLosses": 2,
-      "goalDifference": -28,
-      "points": 24,
-      "playoffSeed": 13,
-      "group": "Western Conference",
-      "sourceRank": 13,
       "rank": 27
     },
     {
@@ -384,26 +384,26 @@
       "rank": 29
     },
     {
-      "team": "Pittsburgh Penguins",
-      "played": 26,
-      "wins": 9,
-      "losses": 15,
-      "otLosses": 2,
-      "goalDifference": -13,
-      "points": 20,
+      "team": "Columbus Blue Jackets",
+      "played": 25,
+      "wins": 10,
+      "losses": 14,
+      "otLosses": 1,
+      "goalDifference": -16,
+      "points": 21,
       "playoffSeed": 15,
       "group": "Eastern Conference",
       "sourceRank": 15,
       "rank": 30
     },
     {
-      "team": "Columbus Blue Jackets",
-      "played": 24,
+      "team": "Pittsburgh Penguins",
+      "played": 27,
       "wins": 9,
-      "losses": 14,
-      "otLosses": 1,
-      "goalDifference": -18,
-      "points": 19,
+      "losses": 16,
+      "otLosses": 2,
+      "goalDifference": -15,
+      "points": 20,
       "playoffSeed": 16,
       "group": "Eastern Conference",
       "sourceRank": 16,

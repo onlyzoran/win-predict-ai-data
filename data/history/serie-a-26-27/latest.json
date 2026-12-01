@@ -1,7 +1,7 @@
 {
   "leagueId": "serie-a-26-27",
-  "date": "2026-11-30",
-  "fetchedAt": "2026-11-30T21:03:47Z",
+  "date": "2026-12-01",
+  "fetchedAt": "2026-12-01T15:29:16Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -49,6 +49,20 @@
       "rank": 3
     },
     {
+      "team": "AC Milan",
+      "played": 13,
+      "wins": 9,
+      "draws": 3,
+      "losses": 1,
+      "goalsFor": 29,
+      "goalsAgainst": 14,
+      "goalDifference": 15,
+      "points": 30,
+      "group": "2026-2027 Italian Serie A",
+      "sourceRank": 4,
+      "rank": 4
+    },
+    {
       "team": "Como",
       "played": 13,
       "wins": 9,
@@ -58,20 +72,6 @@
       "goalsAgainst": 10,
       "goalDifference": 13,
       "points": 29,
-      "group": "2026-2027 Italian Serie A",
-      "sourceRank": 4,
-      "rank": 4
-    },
-    {
-      "team": "AC Milan",
-      "played": 12,
-      "wins": 8,
-      "draws": 3,
-      "losses": 1,
-      "goalsFor": 28,
-      "goalsAgainst": 14,
-      "goalDifference": 14,
-      "points": 27,
       "group": "2026-2027 Italian Serie A",
       "sourceRank": 5,
       "rank": 5
@@ -157,21 +157,21 @@
       "goalDifference": -7,
       "points": 16,
       "group": "2026-2027 Italian Serie A",
-      "sourceRank": 12,
+      "sourceRank": 11,
       "rank": 11
     },
     {
       "team": "Cagliari",
-      "played": 12,
+      "played": 13,
       "wins": 5,
       "draws": 1,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 10,
-      "goalsAgainst": 17,
-      "goalDifference": -7,
+      "goalsAgainst": 18,
+      "goalDifference": -8,
       "points": 16,
       "group": "2026-2027 Italian Serie A",
-      "sourceRank": 11,
+      "sourceRank": 12,
       "rank": 12
     },
     {
