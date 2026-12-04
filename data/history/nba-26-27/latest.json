@@ -1,7 +1,7 @@
 {
   "leagueId": "nba-26-27",
-  "date": "2026-12-03",
-  "fetchedAt": "2026-12-03T17:58:35Z",
+  "date": "2026-12-04",
+  "fetchedAt": "2026-12-04T13:18:21Z",
   "source": "espn",
   "metric": "wins",
   "seasonYear": 2027,
@@ -62,26 +62,37 @@
       "rank": 5
     },
     {
+      "team": "Portland Trail Blazers",
+      "wins": 15,
+      "losses": 7,
+      "goalDifference": 140,
+      "winPercent": 0.6818182,
+      "playoffSeed": 5,
+      "group": "Western Conference",
+      "sourceRank": 5,
+      "rank": 6
+    },
+    {
+      "team": "Miami Heat",
+      "wins": 14,
+      "losses": 7,
+      "goalDifference": 30,
+      "winPercent": 0.6666667,
+      "playoffSeed": 2,
+      "group": "Eastern Conference",
+      "sourceRank": 2,
+      "rank": 7
+    },
+    {
       "team": "Detroit Pistons",
       "wins": 14,
       "losses": 7,
       "goalDifference": 124,
       "winPercent": 0.6666667,
-      "playoffSeed": 2,
+      "playoffSeed": 3,
       "group": "Eastern Conference",
-      "sourceRank": 2,
-      "rank": 6
-    },
-    {
-      "team": "Portland Trail Blazers",
-      "wins": 14,
-      "losses": 7,
-      "goalDifference": 131,
-      "winPercent": 0.6666667,
-      "playoffSeed": 5,
-      "group": "Western Conference",
-      "sourceRank": 5,
-      "rank": 7
+      "sourceRank": 3,
+      "rank": 8
     },
     {
       "team": "Memphis Grizzlies",
@@ -92,17 +103,6 @@
       "playoffSeed": 6,
       "group": "Western Conference",
       "sourceRank": 6,
-      "rank": 8
-    },
-    {
-      "team": "Miami Heat",
-      "wins": 13,
-      "losses": 7,
-      "goalDifference": 26,
-      "winPercent": 0.65,
-      "playoffSeed": 3,
-      "group": "Eastern Conference",
-      "sourceRank": 3,
       "rank": 9
     },
     {
@@ -206,31 +206,31 @@
     },
     {
       "team": "Cleveland Cavaliers",
-      "wins": 9,
+      "wins": 10,
       "losses": 12,
-      "goalDifference": -15,
-      "winPercent": 0.42857143,
+      "goalDifference": -3,
+      "winPercent": 0.45454547,
       "playoffSeed": 8,
       "group": "Eastern Conference",
       "sourceRank": 8,
       "rank": 19
     },
     {
-      "team": "Chicago Bulls",
+      "team": "Toronto Raptors",
       "wins": 8,
-      "losses": 12,
-      "goalDifference": -104,
-      "winPercent": 0.4,
+      "losses": 13,
+      "goalDifference": 19,
+      "winPercent": 0.3809524,
       "playoffSeed": 9,
       "group": "Eastern Conference",
       "sourceRank": 9,
       "rank": 20
     },
     {
-      "team": "Toronto Raptors",
+      "team": "Chicago Bulls",
       "wins": 8,
       "losses": 13,
-      "goalDifference": 19,
+      "goalDifference": -116,
       "winPercent": 0.3809524,
       "playoffSeed": 10,
       "group": "Eastern Conference",
@@ -251,9 +251,9 @@
     {
       "team": "Washington Wizards",
       "wins": 7,
-      "losses": 14,
-      "goalDifference": -143,
-      "winPercent": 0.33333334,
+      "losses": 15,
+      "goalDifference": -147,
+      "winPercent": 0.3181818,
       "playoffSeed": 12,
       "group": "Eastern Conference",
       "sourceRank": 12,
@@ -304,17 +304,6 @@
       "rank": 27
     },
     {
-      "team": "Utah Jazz",
-      "wins": 5,
-      "losses": 17,
-      "goalDifference": -145,
-      "winPercent": 0.22727273,
-      "playoffSeed": 14,
-      "group": "Western Conference",
-      "sourceRank": 14,
-      "rank": 28
-    },
-    {
       "team": "Milwaukee Bucks",
       "wins": 5,
       "losses": 18,
@@ -323,6 +312,17 @@
       "playoffSeed": 15,
       "group": "Eastern Conference",
       "sourceRank": 15,
+      "rank": 28
+    },
+    {
+      "team": "Utah Jazz",
+      "wins": 5,
+      "losses": 18,
+      "goalDifference": -154,
+      "winPercent": 0.2173913,
+      "playoffSeed": 14,
+      "group": "Western Conference",
+      "sourceRank": 14,
       "rank": 29
     },
     {

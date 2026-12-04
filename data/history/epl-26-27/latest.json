@@ -1,7 +1,7 @@
 {
   "leagueId": "epl-26-27",
-  "date": "2026-12-03",
-  "fetchedAt": "2026-12-03T17:58:35Z",
+  "date": "2026-12-04",
+  "fetchedAt": "2026-12-04T13:18:20Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -105,6 +105,20 @@
       "rank": 7
     },
     {
+      "team": "Tottenham Hotspur",
+      "played": 13,
+      "wins": 5,
+      "draws": 4,
+      "losses": 4,
+      "goalsFor": 15,
+      "goalsAgainst": 12,
+      "goalDifference": 3,
+      "points": 19,
+      "group": "2026-27 English Premier League",
+      "sourceRank": 8,
+      "rank": 8
+    },
+    {
       "team": "Chelsea",
       "played": 13,
       "wins": 6,
@@ -115,8 +129,8 @@
       "goalDifference": 0,
       "points": 19,
       "group": "2026-27 English Premier League",
-      "sourceRank": 8,
-      "rank": 8
+      "sourceRank": 9,
+      "rank": 9
     },
     {
       "team": "Newcastle United",
@@ -129,8 +143,8 @@
       "goalDifference": -1,
       "points": 19,
       "group": "2026-27 English Premier League",
-      "sourceRank": 9,
-      "rank": 9
+      "sourceRank": 10,
+      "rank": 10
     },
     {
       "team": "Hull City",
@@ -140,20 +154,6 @@
       "losses": 3,
       "goalsFor": 17,
       "goalsAgainst": 14,
-      "goalDifference": 3,
-      "points": 18,
-      "group": "2026-27 English Premier League",
-      "sourceRank": 10,
-      "rank": 10
-    },
-    {
-      "team": "Tottenham Hotspur",
-      "played": 12,
-      "wins": 5,
-      "draws": 3,
-      "losses": 4,
-      "goalsFor": 14,
-      "goalsAgainst": 11,
       "goalDifference": 3,
       "points": 18,
       "group": "2026-27 English Premier League",
@@ -217,6 +217,20 @@
       "rank": 15
     },
     {
+      "team": "Fulham",
+      "played": 13,
+      "wins": 2,
+      "draws": 6,
+      "losses": 5,
+      "goalsFor": 13,
+      "goalsAgainst": 16,
+      "goalDifference": -3,
+      "points": 12,
+      "group": "2026-27 English Premier League",
+      "sourceRank": 16,
+      "rank": 16
+    },
+    {
       "team": "Ipswich Town",
       "played": 13,
       "wins": 3,
@@ -226,20 +240,6 @@
       "goalsAgainst": 26,
       "goalDifference": -9,
       "points": 12,
-      "group": "2026-27 English Premier League",
-      "sourceRank": 16,
-      "rank": 16
-    },
-    {
-      "team": "Fulham",
-      "played": 12,
-      "wins": 2,
-      "draws": 5,
-      "losses": 5,
-      "goalsFor": 12,
-      "goalsAgainst": 15,
-      "goalDifference": -3,
-      "points": 11,
       "group": "2026-27 English Premier League",
       "sourceRank": 17,
       "rank": 17

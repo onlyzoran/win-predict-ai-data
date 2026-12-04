@@ -1,7 +1,7 @@
 {
   "leagueId": "nfl-super-bowl-26-27",
-  "date": "2026-12-03",
-  "fetchedAt": "2026-12-03T17:58:35Z",
+  "date": "2026-12-04",
+  "fetchedAt": "2026-12-04T13:18:21Z",
   "source": "espn",
   "metric": "wins",
   "seasonYear": 2026,
@@ -46,6 +46,19 @@
       "rank": 3
     },
     {
+      "team": "Kansas City Chiefs",
+      "wins": 9,
+      "losses": 3,
+      "goalsFor": 298,
+      "goalsAgainst": 186,
+      "goalDifference": 112,
+      "winPercent": 0.75,
+      "playoffSeed": 2,
+      "group": "American Football Conference",
+      "sourceRank": 2,
+      "rank": 4
+    },
+    {
       "team": "Jacksonville Jaguars",
       "wins": 8,
       "losses": 3,
@@ -53,10 +66,10 @@
       "goalsAgainst": 187,
       "goalDifference": 137,
       "winPercent": 0.72727275,
-      "playoffSeed": 2,
+      "playoffSeed": 3,
       "group": "American Football Conference",
-      "sourceRank": 2,
-      "rank": 4
+      "sourceRank": 3,
+      "rank": 5
     },
     {
       "team": "Cincinnati Bengals",
@@ -66,10 +79,10 @@
       "goalsAgainst": 224,
       "goalDifference": 93,
       "winPercent": 0.72727275,
-      "playoffSeed": 3,
+      "playoffSeed": 4,
       "group": "American Football Conference",
-      "sourceRank": 3,
-      "rank": 5
+      "sourceRank": 4,
+      "rank": 6
     },
     {
       "team": "Denver Broncos",
@@ -78,19 +91,6 @@
       "goalsFor": 241,
       "goalsAgainst": 237,
       "goalDifference": 4,
-      "winPercent": 0.72727275,
-      "playoffSeed": 4,
-      "group": "American Football Conference",
-      "sourceRank": 4,
-      "rank": 6
-    },
-    {
-      "team": "Kansas City Chiefs",
-      "wins": 8,
-      "losses": 3,
-      "goalsFor": 281,
-      "goalsAgainst": 176,
-      "goalDifference": 105,
       "winPercent": 0.72727275,
       "playoffSeed": 5,
       "group": "American Football Conference",
@@ -152,11 +152,11 @@
     {
       "team": "Los Angeles Rams",
       "wins": 7,
-      "losses": 4,
-      "goalsFor": 274,
-      "goalsAgainst": 200,
-      "goalDifference": 74,
-      "winPercent": 0.6363636,
+      "losses": 5,
+      "goalsFor": 284,
+      "goalsAgainst": 217,
+      "goalDifference": 67,
+      "winPercent": 0.5833333,
       "playoffSeed": 7,
       "group": "National Football Conference",
       "sourceRank": 7,
