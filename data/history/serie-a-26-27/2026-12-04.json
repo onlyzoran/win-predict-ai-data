@@ -1,7 +1,7 @@
 {
   "leagueId": "serie-a-26-27",
   "date": "2026-12-04",
-  "fetchedAt": "2026-12-04T13:18:21Z",
+  "fetchedAt": "2026-12-04T23:05:00Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -22,13 +22,13 @@
     },
     {
       "team": "AS Roma",
-      "played": 13,
+      "played": 14,
       "wins": 10,
       "draws": 3,
-      "losses": 0,
+      "losses": 1,
       "goalsFor": 40,
-      "goalsAgainst": 11,
-      "goalDifference": 29,
+      "goalsAgainst": 12,
+      "goalDifference": 28,
       "points": 33,
       "group": "2026-2027 Italian Serie A",
       "sourceRank": 2,
@@ -91,6 +91,20 @@
       "rank": 6
     },
     {
+      "team": "Bologna",
+      "played": 14,
+      "wins": 6,
+      "draws": 4,
+      "losses": 4,
+      "goalsFor": 18,
+      "goalsAgainst": 15,
+      "goalDifference": 3,
+      "points": 22,
+      "group": "2026-2027 Italian Serie A",
+      "sourceRank": 7,
+      "rank": 7
+    },
+    {
       "team": "Juventus",
       "played": 13,
       "wins": 6,
@@ -101,8 +115,8 @@
       "goalDifference": 4,
       "points": 21,
       "group": "2026-2027 Italian Serie A",
-      "sourceRank": 7,
-      "rank": 7
+      "sourceRank": 8,
+      "rank": 8
     },
     {
       "team": "Napoli",
@@ -113,20 +127,6 @@
       "goalsFor": 19,
       "goalsAgainst": 14,
       "goalDifference": 5,
-      "points": 19,
-      "group": "2026-2027 Italian Serie A",
-      "sourceRank": 8,
-      "rank": 8
-    },
-    {
-      "team": "Bologna",
-      "played": 13,
-      "wins": 5,
-      "draws": 4,
-      "losses": 4,
-      "goalsFor": 17,
-      "goalsAgainst": 15,
-      "goalDifference": 2,
       "points": 19,
       "group": "2026-2027 Italian Serie A",
       "sourceRank": 9,

@@ -1,8 +1,8 @@
 {
   "kind": "standings",
   "contestId": "rpl-26-27",
-  "date": "2026-11-30",
-  "fetchedAt": "2026-12-04T13:18:21Z",
+  "date": "2026-12-04",
+  "fetchedAt": "2026-12-04T23:05:00Z",
   "provider": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -105,14 +105,14 @@
     },
     {
       "participantId": "krylia-sovetov",
-      "played": 16,
-      "wins": 4,
+      "played": 17,
+      "wins": 5,
       "draws": 7,
       "losses": 5,
-      "goalsFor": 19,
-      "goalsAgainst": 23,
-      "goalDifference": -4,
-      "points": 19,
+      "goalsFor": 21,
+      "goalsAgainst": 24,
+      "goalDifference": -3,
+      "points": 22,
       "rank": 9
     },
     {
@@ -153,13 +153,13 @@
     },
     {
       "participantId": "dynamo-makhachkala",
-      "played": 16,
+      "played": 17,
       "wins": 5,
       "draws": 2,
-      "losses": 9,
-      "goalsFor": 19,
-      "goalsAgainst": 29,
-      "goalDifference": -10,
+      "losses": 10,
+      "goalsFor": 20,
+      "goalsAgainst": 31,
+      "goalDifference": -11,
       "points": 17,
       "rank": 13
     },
@@ -200,6 +200,6 @@
       "rank": 16
     }
   ],
-  "tour": 16,
-  "tourStatus": "final"
+  "tour": 17,
+  "tourStatus": "in_progress"
 }

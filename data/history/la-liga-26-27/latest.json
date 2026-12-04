@@ -1,7 +1,7 @@
 {
   "leagueId": "la-liga-26-27",
   "date": "2026-12-04",
-  "fetchedAt": "2026-12-04T13:18:20Z",
+  "fetchedAt": "2026-12-04T23:05:00Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -91,6 +91,20 @@
       "rank": 6
     },
     {
+      "team": "Alavés",
+      "played": 15,
+      "wins": 5,
+      "draws": 5,
+      "losses": 5,
+      "goalsFor": 22,
+      "goalsAgainst": 21,
+      "goalDifference": 1,
+      "points": 20,
+      "group": "2026-27 LALIGA",
+      "sourceRank": 7,
+      "rank": 7
+    },
+    {
       "team": "Racing Santander",
       "played": 14,
       "wins": 6,
@@ -101,8 +115,8 @@
       "goalDifference": -10,
       "points": 20,
       "group": "2026-27 LALIGA",
-      "sourceRank": 7,
-      "rank": 7
+      "sourceRank": 8,
+      "rank": 8
     },
     {
       "team": "Athletic Club",
@@ -113,20 +127,6 @@
       "goalsFor": 19,
       "goalsAgainst": 15,
       "goalDifference": 4,
-      "points": 19,
-      "group": "2026-27 LALIGA",
-      "sourceRank": 8,
-      "rank": 8
-    },
-    {
-      "team": "Alavés",
-      "played": 14,
-      "wins": 5,
-      "draws": 4,
-      "losses": 5,
-      "goalsFor": 20,
-      "goalsAgainst": 19,
-      "goalDifference": 1,
       "points": 19,
       "group": "2026-27 LALIGA",
       "sourceRank": 9,
@@ -148,14 +148,14 @@
     },
     {
       "team": "Espanyol",
-      "played": 14,
+      "played": 15,
       "wins": 4,
-      "draws": 4,
+      "draws": 5,
       "losses": 6,
-      "goalsFor": 14,
-      "goalsAgainst": 14,
+      "goalsFor": 16,
+      "goalsAgainst": 16,
       "goalDifference": 0,
-      "points": 16,
+      "points": 17,
       "group": "2026-27 LALIGA",
       "sourceRank": 11,
       "rank": 11
