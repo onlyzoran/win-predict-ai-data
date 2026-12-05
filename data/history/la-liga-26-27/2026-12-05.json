@@ -1,7 +1,7 @@
 {
   "leagueId": "la-liga-26-27",
   "date": "2026-12-05",
-  "fetchedAt": "2026-12-05T07:07:17Z",
+  "fetchedAt": "2026-12-05T16:57:09Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -106,13 +106,13 @@
     },
     {
       "team": "Racing Santander",
-      "played": 14,
+      "played": 15,
       "wins": 6,
       "draws": 2,
-      "losses": 6,
-      "goalsFor": 23,
-      "goalsAgainst": 33,
-      "goalDifference": -10,
+      "losses": 7,
+      "goalsFor": 24,
+      "goalsAgainst": 35,
+      "goalDifference": -11,
       "points": 20,
       "group": "2026-27 LALIGA",
       "sourceRank": 8,
@@ -147,6 +147,20 @@
       "rank": 10
     },
     {
+      "team": "Deportivo",
+      "played": 15,
+      "wins": 4,
+      "draws": 6,
+      "losses": 5,
+      "goalsFor": 19,
+      "goalsAgainst": 23,
+      "goalDifference": -4,
+      "points": 18,
+      "group": "2026-27 LALIGA",
+      "sourceRank": 11,
+      "rank": 11
+    },
+    {
       "team": "Espanyol",
       "played": 15,
       "wins": 4,
@@ -157,8 +171,8 @@
       "goalDifference": 0,
       "points": 17,
       "group": "2026-27 LALIGA",
-      "sourceRank": 11,
-      "rank": 11
+      "sourceRank": 12,
+      "rank": 12
     },
     {
       "team": "Osasuna",
@@ -170,20 +184,6 @@
       "goalsAgainst": 24,
       "goalDifference": -10,
       "points": 16,
-      "group": "2026-27 LALIGA",
-      "sourceRank": 12,
-      "rank": 12
-    },
-    {
-      "team": "Deportivo",
-      "played": 14,
-      "wins": 3,
-      "draws": 6,
-      "losses": 5,
-      "goalsFor": 17,
-      "goalsAgainst": 22,
-      "goalDifference": -5,
-      "points": 15,
       "group": "2026-27 LALIGA",
       "sourceRank": 13,
       "rank": 13
