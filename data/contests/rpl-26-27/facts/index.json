@@ -3,9 +3,9 @@
   "kind": "facts",
   "factKind": "standings",
   "grain": "matchday",
-  "count": 51,
+  "count": 52,
   "first": "2026-07-24",
-  "last": "2026-12-04",
+  "last": "2026-12-05",
   "latestTour": 17,
   "tours": [
     {
@@ -190,9 +190,10 @@
       "tour": 17,
       "status": "in_progress",
       "slices": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-05"
       ],
-      "latestDate": "2026-12-04",
+      "latestDate": "2026-12-05",
       "latestFile": "standings/tour-17/latest.json"
     }
   ],
@@ -247,6 +248,7 @@
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ]
 }
