@@ -1,7 +1,7 @@
 {
   "leagueId": "nba-26-27",
-  "date": "2026-12-05",
-  "fetchedAt": "2026-12-05T16:57:10Z",
+  "date": "2026-12-06",
+  "fetchedAt": "2026-12-06T06:56:14Z",
   "source": "espn",
   "metric": "wins",
   "seasonYear": 2027,
@@ -62,11 +62,11 @@
       "rank": 5
     },
     {
-      "team": "Portland Trail Blazers",
-      "wins": 15,
-      "losses": 7,
-      "goalDifference": 140,
-      "winPercent": 0.6818182,
+      "team": "Memphis Grizzlies",
+      "wins": 16,
+      "losses": 8,
+      "goalDifference": 175,
+      "winPercent": 0.6666667,
       "playoffSeed": 5,
       "group": "Western Conference",
       "sourceRank": 5,
@@ -84,21 +84,21 @@
       "rank": 7
     },
     {
-      "team": "Detroit Pistons",
-      "wins": 14,
-      "losses": 7,
-      "goalDifference": 124,
-      "winPercent": 0.6666667,
+      "team": "Boston Celtics",
+      "wins": 15,
+      "losses": 8,
+      "goalDifference": 192,
+      "winPercent": 0.65217394,
       "playoffSeed": 3,
       "group": "Eastern Conference",
       "sourceRank": 3,
       "rank": 8
     },
     {
-      "team": "Memphis Grizzlies",
+      "team": "Portland Trail Blazers",
       "wins": 15,
       "losses": 8,
-      "goalDifference": 161,
+      "goalDifference": 126,
       "winPercent": 0.65217394,
       "playoffSeed": 6,
       "group": "Western Conference",
@@ -117,10 +117,10 @@
       "rank": 10
     },
     {
-      "team": "Boston Celtics",
+      "team": "Detroit Pistons",
       "wins": 14,
       "losses": 8,
-      "goalDifference": 178,
+      "goalDifference": 110,
       "winPercent": 0.6363636,
       "playoffSeed": 5,
       "group": "Eastern Conference",

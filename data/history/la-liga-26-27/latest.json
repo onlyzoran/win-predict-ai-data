@@ -1,21 +1,21 @@
 {
   "leagueId": "la-liga-26-27",
-  "date": "2026-12-05",
-  "fetchedAt": "2026-12-05T16:57:09Z",
+  "date": "2026-12-06",
+  "fetchedAt": "2026-12-06T06:56:13Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
   "standings": [
     {
       "team": "Barcelona",
-      "played": 15,
-      "wins": 14,
+      "played": 16,
+      "wins": 15,
       "draws": 0,
       "losses": 1,
-      "goalsFor": 58,
-      "goalsAgainst": 17,
-      "goalDifference": 41,
-      "points": 42,
+      "goalsFor": 62,
+      "goalsAgainst": 18,
+      "goalDifference": 44,
+      "points": 45,
       "group": "2026-27 LALIGA",
       "sourceRank": 1,
       "rank": 1
@@ -78,17 +78,31 @@
     },
     {
       "team": "Real Sociedad",
-      "played": 15,
+      "played": 16,
       "wins": 7,
       "draws": 1,
-      "losses": 7,
-      "goalsFor": 25,
-      "goalsAgainst": 31,
-      "goalDifference": -6,
+      "losses": 8,
+      "goalsFor": 26,
+      "goalsAgainst": 34,
+      "goalDifference": -8,
       "points": 22,
       "group": "2026-27 LALIGA",
       "sourceRank": 6,
       "rank": 6
+    },
+    {
+      "team": "Villarreal",
+      "played": 15,
+      "wins": 6,
+      "draws": 3,
+      "losses": 6,
+      "goalsFor": 24,
+      "goalsAgainst": 20,
+      "goalDifference": 4,
+      "points": 21,
+      "group": "2026-27 LALIGA",
+      "sourceRank": 7,
+      "rank": 7
     },
     {
       "team": "Alavés",
@@ -101,8 +115,8 @@
       "goalDifference": 1,
       "points": 20,
       "group": "2026-27 LALIGA",
-      "sourceRank": 7,
-      "rank": 7
+      "sourceRank": 8,
+      "rank": 8
     },
     {
       "team": "Racing Santander",
@@ -115,8 +129,8 @@
       "goalDifference": -11,
       "points": 20,
       "group": "2026-27 LALIGA",
-      "sourceRank": 8,
-      "rank": 8
+      "sourceRank": 9,
+      "rank": 9
     },
     {
       "team": "Athletic Club",
@@ -128,20 +142,6 @@
       "goalsAgainst": 15,
       "goalDifference": 4,
       "points": 19,
-      "group": "2026-27 LALIGA",
-      "sourceRank": 9,
-      "rank": 9
-    },
-    {
-      "team": "Villarreal",
-      "played": 14,
-      "wins": 5,
-      "draws": 3,
-      "losses": 6,
-      "goalsFor": 21,
-      "goalsAgainst": 19,
-      "goalDifference": 2,
-      "points": 18,
       "group": "2026-27 LALIGA",
       "sourceRank": 10,
       "rank": 10
@@ -161,6 +161,20 @@
       "rank": 11
     },
     {
+      "team": "Rayo Vallecano",
+      "played": 14,
+      "wins": 5,
+      "draws": 3,
+      "losses": 6,
+      "goalsFor": 18,
+      "goalsAgainst": 23,
+      "goalDifference": -5,
+      "points": 18,
+      "group": "2026-27 LALIGA",
+      "sourceRank": 12,
+      "rank": 12
+    },
+    {
       "team": "Espanyol",
       "played": 15,
       "wins": 4,
@@ -171,8 +185,8 @@
       "goalDifference": 0,
       "points": 17,
       "group": "2026-27 LALIGA",
-      "sourceRank": 12,
-      "rank": 12
+      "sourceRank": 13,
+      "rank": 13
     },
     {
       "team": "Osasuna",
@@ -185,32 +199,18 @@
       "goalDifference": -10,
       "points": 16,
       "group": "2026-27 LALIGA",
-      "sourceRank": 13,
-      "rank": 13
-    },
-    {
-      "team": "Rayo Vallecano",
-      "played": 13,
-      "wins": 4,
-      "draws": 3,
-      "losses": 6,
-      "goalsFor": 16,
-      "goalsAgainst": 22,
-      "goalDifference": -6,
-      "points": 15,
-      "group": "2026-27 LALIGA",
       "sourceRank": 14,
       "rank": 14
     },
     {
       "team": "Celta Vigo",
-      "played": 14,
+      "played": 15,
       "wins": 2,
       "draws": 7,
-      "losses": 5,
-      "goalsFor": 12,
-      "goalsAgainst": 14,
-      "goalDifference": -2,
+      "losses": 6,
+      "goalsFor": 13,
+      "goalsAgainst": 18,
+      "goalDifference": -5,
       "points": 13,
       "group": "2026-27 LALIGA",
       "sourceRank": 15,
@@ -246,13 +246,13 @@
     },
     {
       "team": "Levante",
-      "played": 14,
+      "played": 15,
       "wins": 2,
       "draws": 6,
-      "losses": 6,
-      "goalsFor": 18,
-      "goalsAgainst": 25,
-      "goalDifference": -7,
+      "losses": 7,
+      "goalsFor": 19,
+      "goalsAgainst": 27,
+      "goalDifference": -8,
       "points": 12,
       "group": "2026-27 LALIGA",
       "sourceRank": 18,

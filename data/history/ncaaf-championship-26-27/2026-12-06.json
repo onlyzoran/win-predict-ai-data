@@ -1,0 +1,210 @@
+{
+  "leagueId": "ncaaf-championship-26-27",
+  "date": "2026-12-06",
+  "fetchedAt": "2026-12-06T06:56:15Z",
+  "source": "espn",
+  "metric": "rank",
+  "seasonYear": 2026,
+  "standings": [
+    {
+      "rank": 1,
+      "team": "Georgia Bulldogs",
+      "wins": 11,
+      "losses": 1,
+      "points": 1738.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 2,
+      "team": "Utah Utes",
+      "wins": 12,
+      "losses": 0,
+      "points": 1686.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 3,
+      "team": "Notre Dame Fighting Irish",
+      "wins": 11,
+      "losses": 1,
+      "points": 1612.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 4,
+      "team": "Miami Hurricanes",
+      "wins": 11,
+      "losses": 1,
+      "points": 1527.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 5,
+      "team": "Texas Longhorns",
+      "wins": 10,
+      "losses": 2,
+      "points": 1462.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 6,
+      "team": "Tennessee Volunteers",
+      "wins": 10,
+      "losses": 2,
+      "points": 1367.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 7,
+      "team": "Wake Forest Demon Deacons",
+      "wins": 11,
+      "losses": 1,
+      "points": 1348.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 8,
+      "team": "Texas Tech Red Raiders",
+      "wins": 11,
+      "losses": 1,
+      "points": 1278.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 9,
+      "team": "BYU Cougars",
+      "wins": 10,
+      "losses": 2,
+      "points": 1172.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 10,
+      "team": "Indiana Hoosiers",
+      "wins": 10,
+      "losses": 2,
+      "points": 1124.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 11,
+      "team": "Iowa Hawkeyes",
+      "wins": 10,
+      "losses": 2,
+      "points": 1069.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 12,
+      "team": "USC Trojans",
+      "wins": 9,
+      "losses": 3,
+      "points": 942.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 13,
+      "team": "Alabama Crimson Tide",
+      "wins": 9,
+      "losses": 3,
+      "points": 899.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 14,
+      "team": "Arizona Wildcats",
+      "wins": 9,
+      "losses": 3,
+      "points": 788.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 15,
+      "team": "UCLA Bruins",
+      "wins": 10,
+      "losses": 2,
+      "points": 771.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 16,
+      "team": "Houston Cougars",
+      "wins": 9,
+      "losses": 3,
+      "points": 649.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 17,
+      "team": "Oklahoma Sooners",
+      "wins": 8,
+      "losses": 4,
+      "points": 554.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 18,
+      "team": "Florida Gators",
+      "wins": 8,
+      "losses": 4,
+      "points": 450.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 19,
+      "team": "Washington Huskies",
+      "wins": 8,
+      "losses": 4,
+      "points": 313.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 20,
+      "team": "Ohio State Buckeyes",
+      "wins": 8,
+      "losses": 4,
+      "points": 303.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 21,
+      "team": "Oregon Ducks",
+      "wins": 8,
+      "losses": 4,
+      "points": 299.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 22,
+      "team": "Liberty Flames",
+      "wins": 11,
+      "losses": 1,
+      "points": 281.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 23,
+      "team": "Boise State Broncos",
+      "wins": 10,
+      "losses": 2,
+      "points": 276.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 24,
+      "team": "Ole Miss Rebels",
+      "wins": 8,
+      "losses": 4,
+      "points": 252.0,
+      "group": "AP Top 25"
+    },
+    {
+      "rank": 25,
+      "team": "Auburn Tigers",
+      "wins": 8,
+      "losses": 4,
+      "points": 247.0,
+      "group": "AP Top 25"
+    }
+  ]
+}
