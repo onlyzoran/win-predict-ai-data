@@ -1,7 +1,7 @@
 {
   "leagueId": "la-liga-26-27",
   "date": "2026-12-06",
-  "fetchedAt": "2026-12-06T06:56:13Z",
+  "fetchedAt": "2026-12-06T16:55:48Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -147,6 +147,20 @@
       "rank": 10
     },
     {
+      "team": "Osasuna",
+      "played": 15,
+      "wins": 5,
+      "draws": 4,
+      "losses": 6,
+      "goalsFor": 16,
+      "goalsAgainst": 24,
+      "goalDifference": -8,
+      "points": 19,
+      "group": "2026-27 LALIGA",
+      "sourceRank": 11,
+      "rank": 11
+    },
+    {
       "team": "Deportivo",
       "played": 15,
       "wins": 4,
@@ -157,8 +171,8 @@
       "goalDifference": -4,
       "points": 18,
       "group": "2026-27 LALIGA",
-      "sourceRank": 11,
-      "rank": 11
+      "sourceRank": 12,
+      "rank": 12
     },
     {
       "team": "Rayo Vallecano",
@@ -171,8 +185,8 @@
       "goalDifference": -5,
       "points": 18,
       "group": "2026-27 LALIGA",
-      "sourceRank": 12,
-      "rank": 12
+      "sourceRank": 13,
+      "rank": 13
     },
     {
       "team": "Espanyol",
@@ -184,20 +198,6 @@
       "goalsAgainst": 16,
       "goalDifference": 0,
       "points": 17,
-      "group": "2026-27 LALIGA",
-      "sourceRank": 13,
-      "rank": 13
-    },
-    {
-      "team": "Osasuna",
-      "played": 14,
-      "wins": 4,
-      "draws": 4,
-      "losses": 6,
-      "goalsFor": 14,
-      "goalsAgainst": 24,
-      "goalDifference": -10,
-      "points": 16,
       "group": "2026-27 LALIGA",
       "sourceRank": 14,
       "rank": 14
@@ -260,13 +260,13 @@
     },
     {
       "team": "Elche",
-      "played": 14,
+      "played": 15,
       "wins": 2,
       "draws": 5,
-      "losses": 7,
+      "losses": 8,
       "goalsFor": 17,
-      "goalsAgainst": 24,
-      "goalDifference": -7,
+      "goalsAgainst": 26,
+      "goalDifference": -9,
       "points": 11,
       "group": "2026-27 LALIGA",
       "sourceRank": 19,

@@ -1,63 +1,63 @@
 {
   "leagueId": "f1-drivers-26",
   "date": "2026-12-06",
-  "fetchedAt": "2026-12-06T06:56:15Z",
+  "fetchedAt": "2026-12-06T16:55:50Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
   "standings": [
     {
       "team": "Kimi Antonelli",
-      "points": 427,
+      "points": 442,
       "group": "Driver Standings",
       "sourceRank": 1,
       "rank": 1
     },
     {
       "team": "Max Verstappen",
-      "points": 316,
+      "points": 341,
       "group": "Driver Standings",
       "sourceRank": 2,
       "rank": 2
     },
     {
       "team": "George Russell",
-      "points": 282,
+      "points": 292,
       "group": "Driver Standings",
       "sourceRank": 3,
       "rank": 3
     },
     {
-      "team": "Lewis Hamilton",
-      "points": 275,
+      "team": "Lando Norris",
+      "points": 286,
       "group": "Driver Standings",
       "sourceRank": 4,
       "rank": 4
     },
     {
-      "team": "Lando Norris",
-      "points": 274,
+      "team": "Lewis Hamilton",
+      "points": 283,
       "group": "Driver Standings",
       "sourceRank": 5,
       "rank": 5
     },
     {
       "team": "Charles Leclerc",
-      "points": 256,
+      "points": 262,
       "group": "Driver Standings",
       "sourceRank": 6,
       "rank": 6
     },
     {
       "team": "Oscar Piastri",
-      "points": 182,
+      "points": 200,
       "group": "Driver Standings",
       "sourceRank": 7,
       "rank": 7
     },
     {
       "team": "Isack Hadjar",
-      "points": 126,
+      "points": 130,
       "group": "Driver Standings",
       "sourceRank": 8,
       "rank": 8
@@ -71,7 +71,7 @@
     },
     {
       "team": "Pierre Gasly",
-      "points": 52,
+      "points": 54,
       "group": "Driver Standings",
       "sourceRank": 10,
       "rank": 10
@@ -92,7 +92,7 @@
     },
     {
       "team": "Oliver Bearman",
-      "points": 23,
+      "points": 24,
       "group": "Driver Standings",
       "sourceRank": 13,
       "rank": 13

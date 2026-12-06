@@ -1,35 +1,35 @@
 {
   "leagueId": "f1-constructors-26",
   "date": "2026-12-06",
-  "fetchedAt": "2026-12-06T06:56:15Z",
+  "fetchedAt": "2026-12-06T16:55:50Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
   "standings": [
     {
       "team": "Mercedes",
-      "points": 709,
+      "points": 734,
       "group": "Constructor Standings",
       "sourceRank": 1,
       "rank": 1
     },
     {
       "team": "Ferrari",
-      "points": 531,
+      "points": 545,
       "group": "Constructor Standings",
       "sourceRank": 2,
       "rank": 2
     },
     {
-      "team": "Red Bull",
-      "points": 456,
+      "team": "McLaren",
+      "points": 486,
       "group": "Constructor Standings",
       "sourceRank": 3,
       "rank": 3
     },
     {
-      "team": "McLaren",
-      "points": 456,
+      "team": "Red Bull",
+      "points": 485,
       "group": "Constructor Standings",
       "sourceRank": 4,
       "rank": 4
@@ -43,14 +43,14 @@
     },
     {
       "team": "Alpine",
-      "points": 87,
+      "points": 89,
       "group": "Constructor Standings",
       "sourceRank": 6,
       "rank": 6
     },
     {
       "team": "Haas",
-      "points": 31,
+      "points": 32,
       "group": "Constructor Standings",
       "sourceRank": 7,
       "rank": 7

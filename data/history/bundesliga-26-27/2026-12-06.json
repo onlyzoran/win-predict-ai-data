@@ -1,11 +1,25 @@
 {
   "leagueId": "bundesliga-26-27",
   "date": "2026-12-06",
-  "fetchedAt": "2026-12-06T06:56:13Z",
+  "fetchedAt": "2026-12-06T16:55:48Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
   "standings": [
+    {
+      "team": "Borussia Dortmund",
+      "played": 12,
+      "wins": 8,
+      "draws": 3,
+      "losses": 1,
+      "goalsFor": 19,
+      "goalsAgainst": 9,
+      "goalDifference": 10,
+      "points": 27,
+      "group": "2026-27 German Bundesliga",
+      "sourceRank": 1,
+      "rank": 1
+    },
     {
       "team": "Bayern Munich",
       "played": 12,
@@ -17,8 +31,8 @@
       "goalDifference": 21,
       "points": 26,
       "group": "2026-27 German Bundesliga",
-      "sourceRank": 1,
-      "rank": 1
+      "sourceRank": 2,
+      "rank": 2
     },
     {
       "team": "Bayer Leverkusen",
@@ -31,8 +45,8 @@
       "goalDifference": 10,
       "points": 25,
       "group": "2026-27 German Bundesliga",
-      "sourceRank": 2,
-      "rank": 2
+      "sourceRank": 3,
+      "rank": 3
     },
     {
       "team": "SC Freiburg",
@@ -43,20 +57,6 @@
       "goalsFor": 24,
       "goalsAgainst": 13,
       "goalDifference": 11,
-      "points": 24,
-      "group": "2026-27 German Bundesliga",
-      "sourceRank": 3,
-      "rank": 3
-    },
-    {
-      "team": "Borussia Dortmund",
-      "played": 11,
-      "wins": 7,
-      "draws": 3,
-      "losses": 1,
-      "goalsFor": 18,
-      "goalsAgainst": 9,
-      "goalDifference": 9,
       "points": 24,
       "group": "2026-27 German Bundesliga",
       "sourceRank": 4,
@@ -218,13 +218,13 @@
     },
     {
       "team": "Schalke 04",
-      "played": 11,
+      "played": 12,
       "wins": 1,
       "draws": 4,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 6,
-      "goalsAgainst": 19,
-      "goalDifference": -13,
+      "goalsAgainst": 20,
+      "goalDifference": -14,
       "points": 7,
       "group": "2026-27 German Bundesliga",
       "sourceRank": 16,
