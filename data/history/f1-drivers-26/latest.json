@@ -1,7 +1,7 @@
 {
   "leagueId": "f1-drivers-26",
-  "date": "2026-12-06",
-  "fetchedAt": "2026-12-06T16:55:50Z",
+  "date": "2026-12-07",
+  "fetchedAt": "2026-12-07T07:30:42Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -22,14 +22,14 @@
     },
     {
       "team": "George Russell",
-      "points": 292,
+      "points": 294,
       "group": "Driver Standings",
       "sourceRank": 3,
       "rank": 3
     },
     {
       "team": "Lando Norris",
-      "points": 286,
+      "points": 284,
       "group": "Driver Standings",
       "sourceRank": 4,
       "rank": 4

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:55:50Z",
+  "updatedAt": "2026-12-07T07:30:42Z",
   "contests": {
     "bundesliga-26-27": {
       "title": "Bundesliga",
@@ -380,9 +380,9 @@
       "hasFacts": true,
       "factsGrain": "matchday",
       "facts": {
-        "count": 53,
+        "count": 54,
         "first": "2026-07-24",
-        "last": "2026-12-06",
+        "last": "2026-12-07",
         "latestTour": 17,
         "latestFile": "rpl-26-27/facts/latest.json",
         "indexFile": "rpl-26-27/facts/index.json"

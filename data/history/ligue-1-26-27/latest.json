@@ -1,7 +1,7 @@
 {
   "leagueId": "ligue-1-26-27",
-  "date": "2026-12-06",
-  "fetchedAt": "2026-12-06T16:55:48Z",
+  "date": "2026-12-07",
+  "fetchedAt": "2026-12-07T07:30:39Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -21,6 +21,20 @@
       "rank": 1
     },
     {
+      "team": "Marseille",
+      "played": 13,
+      "wins": 8,
+      "draws": 0,
+      "losses": 5,
+      "goalsFor": 27,
+      "goalsAgainst": 17,
+      "goalDifference": 10,
+      "points": 24,
+      "group": "French Ligue 1 2026-27",
+      "sourceRank": 2,
+      "rank": 2
+    },
+    {
       "team": "Paris FC",
       "played": 13,
       "wins": 7,
@@ -31,8 +45,8 @@
       "goalDifference": 10,
       "points": 24,
       "group": "French Ligue 1 2026-27",
-      "sourceRank": 2,
-      "rank": 2
+      "sourceRank": 3,
+      "rank": 3
     },
     {
       "team": "Lyon",
@@ -45,8 +59,8 @@
       "goalDifference": 6,
       "points": 23,
       "group": "French Ligue 1 2026-27",
-      "sourceRank": 3,
-      "rank": 3
+      "sourceRank": 4,
+      "rank": 4
     },
     {
       "team": "AS Monaco",
@@ -59,8 +73,8 @@
       "goalDifference": 5,
       "points": 23,
       "group": "French Ligue 1 2026-27",
-      "sourceRank": 4,
-      "rank": 4
+      "sourceRank": 5,
+      "rank": 5
     },
     {
       "team": "Lille",
@@ -73,32 +87,18 @@
       "goalDifference": 5,
       "points": 22,
       "group": "French Ligue 1 2026-27",
-      "sourceRank": 5,
-      "rank": 5
-    },
-    {
-      "team": "Marseille",
-      "played": 12,
-      "wins": 7,
-      "draws": 0,
-      "losses": 5,
-      "goalsFor": 26,
-      "goalsAgainst": 17,
-      "goalDifference": 9,
-      "points": 21,
-      "group": "French Ligue 1 2026-27",
       "sourceRank": 6,
       "rank": 6
     },
     {
       "team": "Brest",
-      "played": 12,
+      "played": 13,
       "wins": 6,
       "draws": 3,
-      "losses": 3,
-      "goalsFor": 20,
-      "goalsAgainst": 12,
-      "goalDifference": 8,
+      "losses": 4,
+      "goalsFor": 23,
+      "goalsAgainst": 16,
+      "goalDifference": 7,
       "points": 21,
       "group": "French Ligue 1 2026-27",
       "sourceRank": 7,
@@ -106,17 +106,31 @@
     },
     {
       "team": "Nice",
-      "played": 12,
+      "played": 13,
       "wins": 6,
       "draws": 2,
-      "losses": 4,
+      "losses": 5,
       "goalsFor": 21,
-      "goalsAgainst": 16,
-      "goalDifference": 5,
+      "goalsAgainst": 17,
+      "goalDifference": 4,
       "points": 20,
       "group": "French Ligue 1 2026-27",
       "sourceRank": 8,
       "rank": 8
+    },
+    {
+      "team": "Stade Rennais",
+      "played": 13,
+      "wins": 6,
+      "draws": 2,
+      "losses": 5,
+      "goalsFor": 28,
+      "goalsAgainst": 28,
+      "goalDifference": 0,
+      "points": 20,
+      "group": "French Ligue 1 2026-27",
+      "sourceRank": 9,
+      "rank": 9
     },
     {
       "team": "Lorient",
@@ -129,8 +143,8 @@
       "goalDifference": 1,
       "points": 19,
       "group": "French Ligue 1 2026-27",
-      "sourceRank": 9,
-      "rank": 9
+      "sourceRank": 10,
+      "rank": 10
     },
     {
       "team": "Lens",
@@ -143,8 +157,8 @@
       "goalDifference": 4,
       "points": 17,
       "group": "French Ligue 1 2026-27",
-      "sourceRank": 10,
-      "rank": 10
+      "sourceRank": 11,
+      "rank": 11
     },
     {
       "team": "Toulouse",
@@ -155,20 +169,6 @@
       "goalsFor": 19,
       "goalsAgainst": 19,
       "goalDifference": 0,
-      "points": 17,
-      "group": "French Ligue 1 2026-27",
-      "sourceRank": 11,
-      "rank": 11
-    },
-    {
-      "team": "Stade Rennais",
-      "played": 12,
-      "wins": 5,
-      "draws": 2,
-      "losses": 5,
-      "goalsFor": 24,
-      "goalsAgainst": 25,
-      "goalDifference": -1,
       "points": 17,
       "group": "French Ligue 1 2026-27",
       "sourceRank": 12,

@@ -1,8 +1,8 @@
 {
   "kind": "standings",
   "contestId": "rpl-26-27",
-  "date": "2026-12-06",
-  "fetchedAt": "2026-12-06T16:55:48Z",
+  "date": "2026-12-07",
+  "fetchedAt": "2026-12-07T07:30:39Z",
   "provider": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -45,14 +45,14 @@
     },
     {
       "participantId": "krasnodar",
-      "played": 16,
-      "wins": 7,
+      "played": 17,
+      "wins": 8,
       "draws": 7,
       "losses": 2,
-      "goalsFor": 27,
+      "goalsFor": 28,
       "goalsAgainst": 20,
-      "goalDifference": 7,
-      "points": 28,
+      "goalDifference": 8,
+      "points": 31,
       "rank": 4
     },
     {
@@ -93,13 +93,13 @@
     },
     {
       "participantId": "rubin-kazan",
-      "played": 16,
+      "played": 17,
       "wins": 6,
       "draws": 6,
-      "losses": 4,
+      "losses": 5,
       "goalsFor": 20,
-      "goalsAgainst": 19,
-      "goalDifference": 1,
+      "goalsAgainst": 20,
+      "goalDifference": 0,
       "points": 24,
       "rank": 8
     },
@@ -201,5 +201,5 @@
     }
   ],
   "tour": 17,
-  "tourStatus": "in_progress"
+  "tourStatus": "final"
 }
