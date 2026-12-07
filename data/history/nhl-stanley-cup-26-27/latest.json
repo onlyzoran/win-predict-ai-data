@@ -1,7 +1,7 @@
 {
   "leagueId": "nhl-stanley-cup-26-27",
   "date": "2026-12-07",
-  "fetchedAt": "2026-12-07T07:30:40Z",
+  "fetchedAt": "2026-12-07T21:38:08Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2027,
@@ -59,6 +59,19 @@
       "rank": 4
     },
     {
+      "team": "Colorado Avalanche",
+      "played": 30,
+      "wins": 20,
+      "losses": 7,
+      "otLosses": 3,
+      "goalDifference": 41,
+      "points": 43,
+      "playoffSeed": 3,
+      "group": "Western Conference",
+      "sourceRank": 3,
+      "rank": 5
+    },
+    {
       "team": "Ottawa Senators",
       "played": 32,
       "wins": 20,
@@ -69,7 +82,7 @@
       "playoffSeed": 3,
       "group": "Eastern Conference",
       "sourceRank": 3,
-      "rank": 5
+      "rank": 6
     },
     {
       "team": "Vegas Golden Knights",
@@ -79,19 +92,6 @@
       "otLosses": 6,
       "goalDifference": 18,
       "points": 42,
-      "playoffSeed": 3,
-      "group": "Western Conference",
-      "sourceRank": 3,
-      "rank": 6
-    },
-    {
-      "team": "Colorado Avalanche",
-      "played": 29,
-      "wins": 19,
-      "losses": 7,
-      "otLosses": 3,
-      "goalDifference": 40,
-      "points": 41,
       "playoffSeed": 4,
       "group": "Western Conference",
       "sourceRank": 4,
@@ -203,12 +203,12 @@
     },
     {
       "team": "New York Islanders",
-      "played": 29,
+      "played": 30,
       "wins": 14,
       "losses": 10,
-      "otLosses": 5,
-      "goalDifference": 3,
-      "points": 33,
+      "otLosses": 6,
+      "goalDifference": 2,
+      "points": 34,
       "playoffSeed": 8,
       "group": "Eastern Conference",
       "sourceRank": 8,
