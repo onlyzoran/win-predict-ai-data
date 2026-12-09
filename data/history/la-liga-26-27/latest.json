@@ -1,7 +1,7 @@
 {
   "leagueId": "la-liga-26-27",
   "date": "2026-12-09",
-  "fetchedAt": "2026-12-09T01:44:58Z",
+  "fetchedAt": "2026-12-09T23:16:40Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -77,6 +77,20 @@
       "rank": 5
     },
     {
+      "team": "Athletic Club",
+      "played": 15,
+      "wins": 6,
+      "draws": 5,
+      "losses": 4,
+      "goalsFor": 25,
+      "goalsAgainst": 16,
+      "goalDifference": 9,
+      "points": 23,
+      "group": "2026-27 LALIGA",
+      "sourceRank": 6,
+      "rank": 6
+    },
+    {
       "team": "Real Sociedad",
       "played": 16,
       "wins": 7,
@@ -87,8 +101,8 @@
       "goalDifference": -8,
       "points": 22,
       "group": "2026-27 LALIGA",
-      "sourceRank": 6,
-      "rank": 6
+      "sourceRank": 7,
+      "rank": 7
     },
     {
       "team": "Villarreal",
@@ -100,20 +114,6 @@
       "goalsAgainst": 20,
       "goalDifference": 4,
       "points": 21,
-      "group": "2026-27 LALIGA",
-      "sourceRank": 7,
-      "rank": 7
-    },
-    {
-      "team": "Athletic Club",
-      "played": 14,
-      "wins": 5,
-      "draws": 5,
-      "losses": 4,
-      "goalsFor": 20,
-      "goalsAgainst": 16,
-      "goalDifference": 4,
-      "points": 20,
       "group": "2026-27 LALIGA",
       "sourceRank": 8,
       "rank": 8
@@ -176,13 +176,13 @@
     },
     {
       "team": "Rayo Vallecano",
-      "played": 14,
+      "played": 15,
       "wins": 5,
       "draws": 3,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 18,
-      "goalsAgainst": 23,
-      "goalDifference": -5,
+      "goalsAgainst": 28,
+      "goalDifference": -10,
       "points": 18,
       "group": "2026-27 LALIGA",
       "sourceRank": 13,
