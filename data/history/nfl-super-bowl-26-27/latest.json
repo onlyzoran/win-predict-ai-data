@@ -1,7 +1,7 @@
 {
   "leagueId": "nfl-super-bowl-26-27",
-  "date": "2026-12-10",
-  "fetchedAt": "2026-12-10T14:00:14Z",
+  "date": "2026-12-11",
+  "fetchedAt": "2026-12-11T07:58:46Z",
   "source": "espn",
   "metric": "wins",
   "seasonYear": 2026,
@@ -46,6 +46,19 @@
       "rank": 3
     },
     {
+      "team": "Minnesota Vikings",
+      "wins": 10,
+      "losses": 3,
+      "goalsFor": 254,
+      "goalsAgainst": 201,
+      "goalDifference": 53,
+      "winPercent": 0.7692308,
+      "playoffSeed": 5,
+      "group": "National Football Conference",
+      "sourceRank": 5,
+      "rank": 4
+    },
+    {
       "team": "Denver Broncos",
       "wins": 9,
       "losses": 3,
@@ -56,7 +69,7 @@
       "playoffSeed": 2,
       "group": "American Football Conference",
       "sourceRank": 2,
-      "rank": 4
+      "rank": 5
     },
     {
       "team": "Kansas City Chiefs",
@@ -69,7 +82,7 @@
       "playoffSeed": 5,
       "group": "American Football Conference",
       "sourceRank": 5,
-      "rank": 5
+      "rank": 6
     },
     {
       "team": "Detroit Lions",
@@ -78,19 +91,6 @@
       "goalsFor": 343,
       "goalsAgainst": 271,
       "goalDifference": 72,
-      "winPercent": 0.75,
-      "playoffSeed": 5,
-      "group": "National Football Conference",
-      "sourceRank": 5,
-      "rank": 6
-    },
-    {
-      "team": "Minnesota Vikings",
-      "wins": 9,
-      "losses": 3,
-      "goalsFor": 244,
-      "goalsAgainst": 192,
-      "goalDifference": 52,
       "winPercent": 0.75,
       "playoffSeed": 6,
       "group": "National Football Conference",
@@ -150,19 +150,6 @@
       "rank": 11
     },
     {
-      "team": "New England Patriots",
-      "wins": 7,
-      "losses": 5,
-      "goalsFor": 282,
-      "goalsAgainst": 276,
-      "goalDifference": 6,
-      "winPercent": 0.5833333,
-      "playoffSeed": 7,
-      "group": "American Football Conference",
-      "sourceRank": 7,
-      "rank": 12
-    },
-    {
       "team": "Cleveland Browns",
       "wins": 7,
       "losses": 5,
@@ -170,10 +157,10 @@
       "goalsAgainst": 246,
       "goalDifference": -18,
       "winPercent": 0.5833333,
-      "playoffSeed": 8,
+      "playoffSeed": 7,
       "group": "American Football Conference",
-      "sourceRank": 8,
-      "rank": 13
+      "sourceRank": 7,
+      "rank": 12
     },
     {
       "team": "Green Bay Packers",
@@ -186,7 +173,7 @@
       "playoffSeed": 7,
       "group": "National Football Conference",
       "sourceRank": 7,
-      "rank": 14
+      "rank": 13
     },
     {
       "team": "Seattle Seahawks",
@@ -199,7 +186,7 @@
       "playoffSeed": 8,
       "group": "National Football Conference",
       "sourceRank": 8,
-      "rank": 15
+      "rank": 14
     },
     {
       "team": "Los Angeles Rams",
@@ -212,6 +199,19 @@
       "playoffSeed": 9,
       "group": "National Football Conference",
       "sourceRank": 9,
+      "rank": 15
+    },
+    {
+      "team": "New England Patriots",
+      "wins": 7,
+      "losses": 6,
+      "goalsFor": 291,
+      "goalsAgainst": 286,
+      "goalDifference": 5,
+      "winPercent": 0.53846157,
+      "playoffSeed": 8,
+      "group": "American Football Conference",
+      "sourceRank": 8,
       "rank": 16
     },
     {
