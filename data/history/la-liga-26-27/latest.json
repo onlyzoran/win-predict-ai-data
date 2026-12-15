@@ -1,7 +1,7 @@
 {
   "leagueId": "la-liga-26-27",
-  "date": "2026-12-14",
-  "fetchedAt": "2026-12-14T06:15:22Z",
+  "date": "2026-12-15",
+  "fetchedAt": "2026-12-15T04:48:01Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -175,6 +175,20 @@
       "rank": 12
     },
     {
+      "team": "Espanyol",
+      "played": 16,
+      "wins": 4,
+      "draws": 6,
+      "losses": 6,
+      "goalsFor": 17,
+      "goalsAgainst": 17,
+      "goalDifference": 0,
+      "points": 18,
+      "group": "2026-27 LALIGA",
+      "sourceRank": 13,
+      "rank": 13
+    },
+    {
       "team": "Rayo Vallecano",
       "played": 16,
       "wins": 5,
@@ -184,20 +198,6 @@
       "goalsAgainst": 30,
       "goalDifference": -12,
       "points": 18,
-      "group": "2026-27 LALIGA",
-      "sourceRank": 13,
-      "rank": 13
-    },
-    {
-      "team": "Espanyol",
-      "played": 15,
-      "wins": 4,
-      "draws": 5,
-      "losses": 6,
-      "goalsFor": 16,
-      "goalsAgainst": 16,
-      "goalDifference": 0,
-      "points": 17,
       "group": "2026-27 LALIGA",
       "sourceRank": 14,
       "rank": 14
@@ -218,14 +218,14 @@
     },
     {
       "team": "Celta Vigo",
-      "played": 15,
+      "played": 16,
       "wins": 2,
-      "draws": 7,
+      "draws": 8,
       "losses": 6,
-      "goalsFor": 13,
-      "goalsAgainst": 18,
+      "goalsFor": 14,
+      "goalsAgainst": 19,
       "goalDifference": -5,
-      "points": 13,
+      "points": 14,
       "group": "2026-27 LALIGA",
       "sourceRank": 16,
       "rank": 16
