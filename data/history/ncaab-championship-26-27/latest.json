@@ -1,7 +1,7 @@
 {
   "leagueId": "ncaab-championship-26-27",
-  "date": "2026-12-15",
-  "fetchedAt": "2026-12-15T04:48:02Z",
+  "date": "2026-12-16",
+  "fetchedAt": "2026-12-16T03:36:36Z",
   "source": "espn",
   "metric": "rank",
   "seasonYear": 2027,
@@ -41,7 +41,7 @@
     {
       "rank": 5,
       "team": "LSU Tigers",
-      "wins": 11,
+      "wins": 10,
       "losses": 0,
       "points": 1215.0,
       "group": "AP Top 25"
