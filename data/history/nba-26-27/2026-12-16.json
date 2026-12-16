@@ -1,17 +1,17 @@
 {
   "leagueId": "nba-26-27",
   "date": "2026-12-16",
-  "fetchedAt": "2026-12-16T03:36:34Z",
+  "fetchedAt": "2026-12-16T18:47:04Z",
   "source": "espn",
   "metric": "wins",
   "seasonYear": 2027,
   "standings": [
     {
       "team": "San Antonio Spurs",
-      "wins": 21,
+      "wins": 22,
       "losses": 5,
-      "goalDifference": 272,
-      "winPercent": 0.8076923,
+      "goalDifference": 276,
+      "winPercent": 0.8148148,
       "playoffSeed": 1,
       "group": "Western Conference",
       "sourceRank": 1,
@@ -117,21 +117,21 @@
       "rank": 10
     },
     {
-      "team": "Portland Trail Blazers",
-      "wins": 15,
+      "team": "Dallas Mavericks",
+      "wins": 14,
       "losses": 10,
-      "goalDifference": 85,
-      "winPercent": 0.6,
+      "goalDifference": 32,
+      "winPercent": 0.5833333,
       "playoffSeed": 6,
       "group": "Western Conference",
       "sourceRank": 6,
       "rank": 11
     },
     {
-      "team": "Dallas Mavericks",
+      "team": "Denver Nuggets",
       "wins": 14,
       "losses": 10,
-      "goalDifference": 32,
+      "goalDifference": -10,
       "winPercent": 0.5833333,
       "playoffSeed": 7,
       "group": "Western Conference",
@@ -139,11 +139,11 @@
       "rank": 12
     },
     {
-      "team": "Denver Nuggets",
-      "wins": 13,
-      "losses": 10,
-      "goalDifference": -19,
-      "winPercent": 0.5652174,
+      "team": "Portland Trail Blazers",
+      "wins": 15,
+      "losses": 11,
+      "goalDifference": 76,
+      "winPercent": 0.5769231,
       "playoffSeed": 8,
       "group": "Western Conference",
       "sourceRank": 8,
@@ -216,10 +216,10 @@
       "rank": 19
     },
     {
-      "team": "Cleveland Cavaliers",
+      "team": "Chicago Bulls",
       "wins": 10,
       "losses": 15,
-      "goalDifference": -76,
+      "goalDifference": -135,
       "winPercent": 0.4,
       "playoffSeed": 9,
       "group": "Eastern Conference",
@@ -227,10 +227,10 @@
       "rank": 20
     },
     {
-      "team": "Chicago Bulls",
+      "team": "Indiana Pacers",
       "wins": 10,
       "losses": 15,
-      "goalDifference": -135,
+      "goalDifference": -19,
       "winPercent": 0.4,
       "playoffSeed": 10,
       "group": "Eastern Conference",
@@ -238,11 +238,11 @@
       "rank": 21
     },
     {
-      "team": "Indiana Pacers",
+      "team": "Cleveland Cavaliers",
       "wins": 10,
-      "losses": 15,
-      "goalDifference": -19,
-      "winPercent": 0.4,
+      "losses": 16,
+      "goalDifference": -80,
+      "winPercent": 0.3846154,
       "playoffSeed": 11,
       "group": "Eastern Conference",
       "sourceRank": 11,
