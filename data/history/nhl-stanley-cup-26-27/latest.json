@@ -1,7 +1,7 @@
 {
   "leagueId": "nhl-stanley-cup-26-27",
   "date": "2026-12-17",
-  "fetchedAt": "2026-12-17T05:26:56Z",
+  "fetchedAt": "2026-12-17T14:58:22Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2027,
@@ -86,12 +86,12 @@
     },
     {
       "team": "Vegas Golden Knights",
-      "played": 34,
+      "played": 35,
       "wins": 19,
       "losses": 8,
-      "otLosses": 7,
-      "goalDifference": 16,
-      "points": 45,
+      "otLosses": 8,
+      "goalDifference": 15,
+      "points": 46,
       "playoffSeed": 4,
       "group": "Western Conference",
       "sourceRank": 4,
@@ -267,6 +267,19 @@
       "rank": 20
     },
     {
+      "team": "San Jose Sharks",
+      "played": 38,
+      "wins": 17,
+      "losses": 18,
+      "otLosses": 3,
+      "goalDifference": -35,
+      "points": 37,
+      "playoffSeed": 11,
+      "group": "Western Conference",
+      "sourceRank": 11,
+      "rank": 21
+    },
+    {
       "team": "Washington Capitals",
       "played": 31,
       "wins": 18,
@@ -276,19 +289,6 @@
       "points": 36,
       "playoffSeed": 11,
       "group": "Eastern Conference",
-      "sourceRank": 11,
-      "rank": 21
-    },
-    {
-      "team": "San Jose Sharks",
-      "played": 37,
-      "wins": 16,
-      "losses": 18,
-      "otLosses": 3,
-      "goalDifference": -36,
-      "points": 35,
-      "playoffSeed": 11,
-      "group": "Western Conference",
       "sourceRank": 11,
       "rank": 22
     },
