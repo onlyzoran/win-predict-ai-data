@@ -1,7 +1,7 @@
 {
   "leagueId": "bundesliga-26-27",
-  "date": "2026-12-18",
-  "fetchedAt": "2026-12-18T20:25:32Z",
+  "date": "2026-12-19",
+  "fetchedAt": "2026-12-19T04:43:40Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -21,6 +21,20 @@
       "rank": 1
     },
     {
+      "team": "Bayern Munich",
+      "played": 14,
+      "wins": 8,
+      "draws": 5,
+      "losses": 1,
+      "goalsFor": 34,
+      "goalsAgainst": 13,
+      "goalDifference": 21,
+      "points": 29,
+      "group": "2026-27 German Bundesliga",
+      "sourceRank": 2,
+      "rank": 2
+    },
+    {
       "team": "Bayer Leverkusen",
       "played": 13,
       "wins": 9,
@@ -31,8 +45,8 @@
       "goalDifference": 13,
       "points": 28,
       "group": "2026-27 German Bundesliga",
-      "sourceRank": 2,
-      "rank": 2
+      "sourceRank": 3,
+      "rank": 3
     },
     {
       "team": "SC Freiburg",
@@ -44,20 +58,6 @@
       "goalsAgainst": 14,
       "goalDifference": 14,
       "points": 27,
-      "group": "2026-27 German Bundesliga",
-      "sourceRank": 3,
-      "rank": 3
-    },
-    {
-      "team": "Bayern Munich",
-      "played": 13,
-      "wins": 7,
-      "draws": 5,
-      "losses": 1,
-      "goalsFor": 32,
-      "goalsAgainst": 13,
-      "goalDifference": 19,
-      "points": 26,
       "group": "2026-27 German Bundesliga",
       "sourceRank": 4,
       "rank": 4
@@ -92,13 +92,13 @@
     },
     {
       "team": "Werder Bremen",
-      "played": 13,
+      "played": 14,
       "wins": 5,
       "draws": 4,
-      "losses": 4,
+      "losses": 5,
       "goalsFor": 25,
-      "goalsAgainst": 23,
-      "goalDifference": 2,
+      "goalsAgainst": 25,
+      "goalDifference": 0,
       "points": 19,
       "group": "2026-27 German Bundesliga",
       "sourceRank": 7,
