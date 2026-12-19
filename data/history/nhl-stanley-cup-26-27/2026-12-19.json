@@ -1,19 +1,19 @@
 {
   "leagueId": "nhl-stanley-cup-26-27",
   "date": "2026-12-19",
-  "fetchedAt": "2026-12-19T04:43:40Z",
+  "fetchedAt": "2026-12-19T13:58:19Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2027,
   "standings": [
     {
       "team": "Carolina Hurricanes",
-      "played": 34,
-      "wins": 26,
+      "played": 35,
+      "wins": 27,
       "losses": 5,
       "otLosses": 3,
-      "goalDifference": 68,
-      "points": 55,
+      "goalDifference": 69,
+      "points": 57,
       "playoffSeed": 1,
       "group": "Eastern Conference",
       "sourceRank": 1,
@@ -73,12 +73,12 @@
     },
     {
       "team": "Colorado Avalanche",
-      "played": 34,
+      "played": 35,
       "wins": 21,
       "losses": 9,
-      "otLosses": 4,
-      "goalDifference": 37,
-      "points": 46,
+      "otLosses": 5,
+      "goalDifference": 36,
+      "points": 47,
       "playoffSeed": 3,
       "group": "Western Conference",
       "sourceRank": 3,
@@ -86,12 +86,12 @@
     },
     {
       "team": "Vegas Golden Knights",
-      "played": 35,
+      "played": 36,
       "wins": 19,
       "losses": 8,
-      "otLosses": 8,
-      "goalDifference": 15,
-      "points": 46,
+      "otLosses": 9,
+      "goalDifference": 14,
+      "points": 47,
       "playoffSeed": 4,
       "group": "Western Conference",
       "sourceRank": 4,
@@ -202,6 +202,19 @@
       "rank": 15
     },
     {
+      "team": "New York Islanders",
+      "played": 35,
+      "wins": 16,
+      "losses": 12,
+      "otLosses": 7,
+      "goalDifference": 0,
+      "points": 39,
+      "playoffSeed": 9,
+      "group": "Eastern Conference",
+      "sourceRank": 9,
+      "rank": 16
+    },
+    {
       "team": "Winnipeg Jets",
       "played": 36,
       "wins": 17,
@@ -212,7 +225,7 @@
       "playoffSeed": 9,
       "group": "Western Conference",
       "sourceRank": 9,
-      "rank": 16
+      "rank": 17
     },
     {
       "team": "Buffalo Sabres",
@@ -225,7 +238,7 @@
       "playoffSeed": 8,
       "group": "Eastern Conference",
       "sourceRank": 8,
-      "rank": 17
+      "rank": 18
     },
     {
       "team": "New York Rangers",
@@ -235,19 +248,6 @@
       "otLosses": 2,
       "goalDifference": -13,
       "points": 38,
-      "playoffSeed": 9,
-      "group": "Eastern Conference",
-      "sourceRank": 9,
-      "rank": 18
-    },
-    {
-      "team": "New York Islanders",
-      "played": 34,
-      "wins": 15,
-      "losses": 12,
-      "otLosses": 7,
-      "goalDifference": -1,
-      "points": 37,
       "playoffSeed": 10,
       "group": "Eastern Conference",
       "sourceRank": 10,
