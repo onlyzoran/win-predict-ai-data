@@ -1,7 +1,7 @@
 {
   "leagueId": "serie-a-26-27",
   "date": "2026-12-19",
-  "fetchedAt": "2026-12-19T13:58:19Z",
+  "fetchedAt": "2026-12-19T19:39:29Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -36,14 +36,14 @@
     },
     {
       "team": "AC Milan",
-      "played": 15,
+      "played": 16,
       "wins": 10,
-      "draws": 4,
+      "draws": 5,
       "losses": 1,
-      "goalsFor": 31,
-      "goalsAgainst": 15,
+      "goalsFor": 32,
+      "goalsAgainst": 16,
       "goalDifference": 16,
-      "points": 34,
+      "points": 35,
       "group": "2026-2027 Italian Serie A",
       "sourceRank": 3,
       "rank": 3
@@ -64,14 +64,14 @@
     },
     {
       "team": "Como",
-      "played": 15,
+      "played": 16,
       "wins": 10,
-      "draws": 2,
+      "draws": 3,
       "losses": 3,
-      "goalsFor": 25,
-      "goalsAgainst": 13,
+      "goalsFor": 26,
+      "goalsAgainst": 14,
       "goalDifference": 12,
-      "points": 32,
+      "points": 33,
       "group": "2026-2027 Italian Serie A",
       "sourceRank": 5,
       "rank": 5
@@ -203,6 +203,20 @@
       "rank": 14
     },
     {
+      "team": "Sassuolo",
+      "played": 16,
+      "wins": 4,
+      "draws": 3,
+      "losses": 9,
+      "goalsFor": 22,
+      "goalsAgainst": 34,
+      "goalDifference": -12,
+      "points": 15,
+      "group": "2026-2027 Italian Serie A",
+      "sourceRank": 15,
+      "rank": 15
+    },
+    {
       "team": "Lecce",
       "played": 16,
       "wins": 4,
@@ -213,8 +227,8 @@
       "goalDifference": -18,
       "points": 13,
       "group": "2026-2027 Italian Serie A",
-      "sourceRank": 15,
-      "rank": 15
+      "sourceRank": 16,
+      "rank": 16
     },
     {
       "team": "Fiorentina",
@@ -227,36 +241,8 @@
       "goalDifference": -11,
       "points": 12,
       "group": "2026-2027 Italian Serie A",
-      "sourceRank": 16,
-      "rank": 16
-    },
-    {
-      "team": "Sassuolo",
-      "played": 15,
-      "wins": 3,
-      "draws": 3,
-      "losses": 9,
-      "goalsFor": 18,
-      "goalsAgainst": 33,
-      "goalDifference": -15,
-      "points": 12,
-      "group": "2026-2027 Italian Serie A",
       "sourceRank": 17,
       "rank": 17
-    },
-    {
-      "team": "Parma",
-      "played": 15,
-      "wins": 3,
-      "draws": 2,
-      "losses": 10,
-      "goalsFor": 11,
-      "goalsAgainst": 26,
-      "goalDifference": -15,
-      "points": 11,
-      "group": "2026-2027 Italian Serie A",
-      "sourceRank": 18,
-      "rank": 18
     },
     {
       "team": "Venezia",
@@ -267,6 +253,20 @@
       "goalsFor": 10,
       "goalsAgainst": 26,
       "goalDifference": -16,
+      "points": 11,
+      "group": "2026-2027 Italian Serie A",
+      "sourceRank": 18,
+      "rank": 18
+    },
+    {
+      "team": "Parma",
+      "played": 16,
+      "wins": 3,
+      "draws": 2,
+      "losses": 11,
+      "goalsFor": 12,
+      "goalsAgainst": 30,
+      "goalDifference": -18,
       "points": 11,
       "group": "2026-2027 Italian Serie A",
       "sourceRank": 19,
