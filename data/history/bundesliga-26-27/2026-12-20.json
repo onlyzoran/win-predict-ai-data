@@ -1,7 +1,7 @@
 {
   "leagueId": "bundesliga-26-27",
   "date": "2026-12-20",
-  "fetchedAt": "2026-12-20T14:13:51Z",
+  "fetchedAt": "2026-12-20T19:53:03Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -21,6 +21,20 @@
       "rank": 1
     },
     {
+      "team": "SC Freiburg",
+      "played": 14,
+      "wins": 9,
+      "draws": 3,
+      "losses": 2,
+      "goalsFor": 30,
+      "goalsAgainst": 15,
+      "goalDifference": 15,
+      "points": 30,
+      "group": "2026-27 German Bundesliga",
+      "sourceRank": 2,
+      "rank": 2
+    },
+    {
       "team": "Borussia Dortmund",
       "played": 14,
       "wins": 9,
@@ -31,8 +45,8 @@
       "goalDifference": 10,
       "points": 30,
       "group": "2026-27 German Bundesliga",
-      "sourceRank": 2,
-      "rank": 2
+      "sourceRank": 3,
+      "rank": 3
     },
     {
       "team": "Bayern Munich",
@@ -44,20 +58,6 @@
       "goalsAgainst": 13,
       "goalDifference": 21,
       "points": 29,
-      "group": "2026-27 German Bundesliga",
-      "sourceRank": 3,
-      "rank": 3
-    },
-    {
-      "team": "SC Freiburg",
-      "played": 13,
-      "wins": 8,
-      "draws": 3,
-      "losses": 2,
-      "goalsFor": 28,
-      "goalsAgainst": 14,
-      "goalDifference": 14,
-      "points": 27,
       "group": "2026-27 German Bundesliga",
       "sourceRank": 4,
       "rank": 4
@@ -119,6 +119,20 @@
       "rank": 8
     },
     {
+      "team": "TSG Hoffenheim",
+      "played": 14,
+      "wins": 6,
+      "draws": 1,
+      "losses": 7,
+      "goalsFor": 25,
+      "goalsAgainst": 25,
+      "goalDifference": 0,
+      "points": 19,
+      "group": "2026-27 German Bundesliga",
+      "sourceRank": 9,
+      "rank": 9
+    },
+    {
       "team": "Werder Bremen",
       "played": 14,
       "wins": 5,
@@ -129,8 +143,8 @@
       "goalDifference": 0,
       "points": 19,
       "group": "2026-27 German Bundesliga",
-      "sourceRank": 9,
-      "rank": 9
+      "sourceRank": 10,
+      "rank": 10
     },
     {
       "team": "FC Cologne",
@@ -141,20 +155,6 @@
       "goalsFor": 22,
       "goalsAgainst": 20,
       "goalDifference": 2,
-      "points": 17,
-      "group": "2026-27 German Bundesliga",
-      "sourceRank": 10,
-      "rank": 10
-    },
-    {
-      "team": "VfB Stuttgart",
-      "played": 13,
-      "wins": 5,
-      "draws": 2,
-      "losses": 6,
-      "goalsFor": 21,
-      "goalsAgainst": 23,
-      "goalDifference": -2,
       "points": 17,
       "group": "2026-27 German Bundesliga",
       "sourceRank": 11,
@@ -175,6 +175,20 @@
       "rank": 12
     },
     {
+      "team": "VfB Stuttgart",
+      "played": 14,
+      "wins": 5,
+      "draws": 2,
+      "losses": 7,
+      "goalsFor": 22,
+      "goalsAgainst": 25,
+      "goalDifference": -3,
+      "points": 17,
+      "group": "2026-27 German Bundesliga",
+      "sourceRank": 13,
+      "rank": 13
+    },
+    {
       "team": "Hamburg SV",
       "played": 14,
       "wins": 5,
@@ -184,20 +198,6 @@
       "goalsAgainst": 29,
       "goalDifference": -15,
       "points": 17,
-      "group": "2026-27 German Bundesliga",
-      "sourceRank": 13,
-      "rank": 13
-    },
-    {
-      "team": "TSG Hoffenheim",
-      "played": 13,
-      "wins": 5,
-      "draws": 1,
-      "losses": 7,
-      "goalsFor": 20,
-      "goalsAgainst": 24,
-      "goalDifference": -4,
-      "points": 16,
       "group": "2026-27 German Bundesliga",
       "sourceRank": 14,
       "rank": 14
@@ -232,13 +232,13 @@
     },
     {
       "team": "1. FC Union Berlin",
-      "played": 13,
+      "played": 14,
       "wins": 1,
       "draws": 4,
-      "losses": 8,
-      "goalsFor": 11,
-      "goalsAgainst": 32,
-      "goalDifference": -21,
+      "losses": 9,
+      "goalsFor": 12,
+      "goalsAgainst": 37,
+      "goalDifference": -25,
       "points": 7,
       "group": "2026-27 German Bundesliga",
       "sourceRank": 17,
