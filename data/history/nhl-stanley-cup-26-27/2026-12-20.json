@@ -1,7 +1,7 @@
 {
   "leagueId": "nhl-stanley-cup-26-27",
   "date": "2026-12-20",
-  "fetchedAt": "2026-12-20T04:32:30Z",
+  "fetchedAt": "2026-12-20T14:13:51Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2027,
@@ -241,6 +241,19 @@
       "rank": 18
     },
     {
+      "team": "San Jose Sharks",
+      "played": 39,
+      "wins": 18,
+      "losses": 18,
+      "otLosses": 3,
+      "goalDifference": -34,
+      "points": 39,
+      "playoffSeed": 10,
+      "group": "Western Conference",
+      "sourceRank": 10,
+      "rank": 19
+    },
+    {
       "team": "New York Rangers",
       "played": 36,
       "wins": 18,
@@ -251,7 +264,7 @@
       "playoffSeed": 10,
       "group": "Eastern Conference",
       "sourceRank": 10,
-      "rank": 19
+      "rank": 20
     },
     {
       "team": "Anaheim Ducks",
@@ -260,19 +273,6 @@
       "losses": 17,
       "otLosses": 3,
       "goalDifference": -2,
-      "points": 37,
-      "playoffSeed": 10,
-      "group": "Western Conference",
-      "sourceRank": 10,
-      "rank": 20
-    },
-    {
-      "team": "San Jose Sharks",
-      "played": 38,
-      "wins": 17,
-      "losses": 18,
-      "otLosses": 3,
-      "goalDifference": -35,
       "points": 37,
       "playoffSeed": 11,
       "group": "Western Conference",
@@ -411,11 +411,11 @@
     },
     {
       "team": "Vancouver Canucks",
-      "played": 37,
+      "played": 38,
       "wins": 7,
-      "losses": 28,
+      "losses": 29,
       "otLosses": 2,
-      "goalDifference": -66,
+      "goalDifference": -67,
       "points": 16,
       "playoffSeed": 16,
       "group": "Western Conference",
