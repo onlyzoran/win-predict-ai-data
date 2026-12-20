@@ -1,7 +1,7 @@
 {
   "leagueId": "nfl-super-bowl-26-27",
-  "date": "2026-12-19",
-  "fetchedAt": "2026-12-19T19:39:31Z",
+  "date": "2026-12-20",
+  "fetchedAt": "2026-12-20T04:32:31Z",
   "source": "espn",
   "metric": "wins",
   "seasonYear": 2026,
@@ -124,6 +124,19 @@
       "rank": 9
     },
     {
+      "team": "Seattle Seahawks",
+      "wins": 9,
+      "losses": 5,
+      "goalsFor": 339,
+      "goalsAgainst": 232,
+      "goalDifference": 107,
+      "winPercent": 0.64285713,
+      "playoffSeed": 7,
+      "group": "National Football Conference",
+      "sourceRank": 7,
+      "rank": 10
+    },
+    {
       "team": "Cleveland Browns",
       "wins": 8,
       "losses": 5,
@@ -134,7 +147,7 @@
       "playoffSeed": 6,
       "group": "American Football Conference",
       "sourceRank": 6,
-      "rank": 10
+      "rank": 11
     },
     {
       "team": "Pittsburgh Steelers",
@@ -146,19 +159,6 @@
       "winPercent": 0.61538464,
       "playoffSeed": 7,
       "group": "American Football Conference",
-      "sourceRank": 7,
-      "rank": 11
-    },
-    {
-      "team": "Seattle Seahawks",
-      "wins": 8,
-      "losses": 5,
-      "goalsFor": 314,
-      "goalsAgainst": 215,
-      "goalDifference": 99,
-      "winPercent": 0.61538464,
-      "playoffSeed": 7,
-      "group": "National Football Conference",
       "sourceRank": 7,
       "rank": 12
     },
@@ -347,11 +347,11 @@
     {
       "team": "Philadelphia Eagles",
       "wins": 4,
-      "losses": 9,
-      "goalsFor": 244,
-      "goalsAgainst": 341,
-      "goalDifference": -97,
-      "winPercent": 0.30769232,
+      "losses": 10,
+      "goalsFor": 261,
+      "goalsAgainst": 366,
+      "goalDifference": -105,
+      "winPercent": 0.2857143,
       "playoffSeed": 14,
       "group": "National Football Conference",
       "sourceRank": 14,
