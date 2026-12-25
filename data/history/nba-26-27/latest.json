@@ -1,17 +1,17 @@
 {
   "leagueId": "nba-26-27",
   "date": "2026-12-25",
-  "fetchedAt": "2026-12-25T15:35:50Z",
+  "fetchedAt": "2026-12-25T21:13:00Z",
   "source": "espn",
   "metric": "wins",
   "seasonYear": 2027,
   "standings": [
     {
       "team": "San Antonio Spurs",
-      "wins": 26,
+      "wins": 27,
       "losses": 6,
-      "goalDifference": 317,
-      "winPercent": 0.8125,
+      "goalDifference": 319,
+      "winPercent": 0.8181818,
       "playoffSeed": 1,
       "group": "Western Conference",
       "sourceRank": 1,
@@ -172,17 +172,6 @@
       "rank": 15
     },
     {
-      "team": "New York Knicks",
-      "wins": 15,
-      "losses": 15,
-      "goalDifference": 58,
-      "winPercent": 0.5,
-      "playoffSeed": 7,
-      "group": "Eastern Conference",
-      "sourceRank": 7,
-      "rank": 16
-    },
-    {
       "team": "Golden State Warriors",
       "wins": 15,
       "losses": 15,
@@ -191,7 +180,7 @@
       "playoffSeed": 10,
       "group": "Western Conference",
       "sourceRank": 10,
-      "rank": 17
+      "rank": 16
     },
     {
       "team": "Phoenix Suns",
@@ -202,6 +191,17 @@
       "playoffSeed": 11,
       "group": "Western Conference",
       "sourceRank": 11,
+      "rank": 17
+    },
+    {
+      "team": "New York Knicks",
+      "wins": 15,
+      "losses": 16,
+      "goalDifference": 56,
+      "winPercent": 0.48387095,
+      "playoffSeed": 7,
+      "group": "Eastern Conference",
+      "sourceRank": 7,
       "rank": 18
     },
     {
