@@ -1,7 +1,7 @@
 {
   "leagueId": "nba-26-27",
-  "date": "2026-12-25",
-  "fetchedAt": "2026-12-25T21:13:00Z",
+  "date": "2026-12-26",
+  "fetchedAt": "2026-12-26T05:26:52Z",
   "source": "espn",
   "metric": "wins",
   "seasonYear": 2027,
@@ -18,25 +18,25 @@
       "rank": 1
     },
     {
-      "team": "Los Angeles Lakers",
-      "wins": 23,
-      "losses": 7,
-      "goalDifference": 142,
-      "winPercent": 0.76666665,
-      "playoffSeed": 2,
-      "group": "Western Conference",
-      "sourceRank": 2,
-      "rank": 2
-    },
-    {
       "team": "Boston Celtics",
-      "wins": 22,
+      "wins": 23,
       "losses": 8,
-      "goalDifference": 273,
-      "winPercent": 0.73333335,
+      "goalDifference": 319,
+      "winPercent": 0.7419355,
       "playoffSeed": 1,
       "group": "Eastern Conference",
       "sourceRank": 1,
+      "rank": 2
+    },
+    {
+      "team": "Los Angeles Lakers",
+      "wins": 23,
+      "losses": 8,
+      "goalDifference": 120,
+      "winPercent": 0.7419355,
+      "playoffSeed": 2,
+      "group": "Western Conference",
+      "sourceRank": 2,
       "rank": 3
     },
     {
@@ -53,24 +53,13 @@
     {
       "team": "Minnesota Timberwolves",
       "wins": 21,
-      "losses": 10,
-      "goalDifference": 220,
-      "winPercent": 0.67741936,
+      "losses": 11,
+      "goalDifference": 213,
+      "winPercent": 0.65625,
       "playoffSeed": 4,
       "group": "Western Conference",
       "sourceRank": 4,
       "rank": 5
-    },
-    {
-      "team": "Miami Heat",
-      "wins": 20,
-      "losses": 10,
-      "goalDifference": 52,
-      "winPercent": 0.6666667,
-      "playoffSeed": 2,
-      "group": "Eastern Conference",
-      "sourceRank": 2,
-      "rank": 6
     },
     {
       "team": "Memphis Grizzlies",
@@ -81,14 +70,25 @@
       "playoffSeed": 5,
       "group": "Western Conference",
       "sourceRank": 5,
-      "rank": 7
+      "rank": 6
     },
     {
       "team": "Philadelphia 76ers",
-      "wins": 19,
+      "wins": 20,
       "losses": 11,
-      "goalDifference": -63,
-      "winPercent": 0.6333333,
+      "goalDifference": -41,
+      "winPercent": 0.6451613,
+      "playoffSeed": 2,
+      "group": "Eastern Conference",
+      "sourceRank": 2,
+      "rank": 7
+    },
+    {
+      "team": "Miami Heat",
+      "wins": 20,
+      "losses": 11,
+      "goalDifference": 6,
+      "winPercent": 0.6451613,
       "playoffSeed": 3,
       "group": "Eastern Conference",
       "sourceRank": 3,
@@ -151,10 +151,10 @@
     },
     {
       "team": "Oklahoma City Thunder",
-      "wins": 16,
+      "wins": 17,
       "losses": 14,
-      "goalDifference": 72,
-      "winPercent": 0.53333336,
+      "goalDifference": 79,
+      "winPercent": 0.5483871,
       "playoffSeed": 9,
       "group": "Western Conference",
       "sourceRank": 9,
