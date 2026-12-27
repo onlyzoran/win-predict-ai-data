@@ -1,7 +1,7 @@
 {
   "leagueId": "nhl-stanley-cup-26-27",
   "date": "2026-12-27",
-  "fetchedAt": "2026-12-27T05:14:28Z",
+  "fetchedAt": "2026-12-27T15:13:28Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2027,
@@ -72,6 +72,19 @@
       "rank": 5
     },
     {
+      "team": "Vegas Golden Knights",
+      "played": 39,
+      "wins": 20,
+      "losses": 9,
+      "otLosses": 10,
+      "goalDifference": 14,
+      "points": 50,
+      "playoffSeed": 3,
+      "group": "Western Conference",
+      "sourceRank": 3,
+      "rank": 6
+    },
+    {
       "team": "Colorado Avalanche",
       "played": 36,
       "wins": 22,
@@ -79,10 +92,10 @@
       "otLosses": 5,
       "goalDifference": 37,
       "points": 49,
-      "playoffSeed": 3,
+      "playoffSeed": 4,
       "group": "Western Conference",
-      "sourceRank": 3,
-      "rank": 6
+      "sourceRank": 4,
+      "rank": 7
     },
     {
       "team": "Florida Panthers",
@@ -94,19 +107,6 @@
       "points": 49,
       "playoffSeed": 4,
       "group": "Eastern Conference",
-      "sourceRank": 4,
-      "rank": 7
-    },
-    {
-      "team": "Vegas Golden Knights",
-      "played": 38,
-      "wins": 20,
-      "losses": 9,
-      "otLosses": 9,
-      "goalDifference": 15,
-      "points": 49,
-      "playoffSeed": 4,
-      "group": "Western Conference",
       "sourceRank": 4,
       "rank": 8
     },
@@ -196,22 +196,22 @@
       "otLosses": 5,
       "goalDifference": -1,
       "points": 45,
-      "playoffSeed": 9,
+      "playoffSeed": 8,
       "group": "Western Conference",
-      "sourceRank": 9,
+      "sourceRank": 8,
       "rank": 15
     },
     {
       "team": "Utah Mammoth",
-      "played": 39,
+      "played": 40,
       "wins": 20,
-      "losses": 14,
+      "losses": 15,
       "otLosses": 5,
-      "goalDifference": -6,
+      "goalDifference": -10,
       "points": 45,
-      "playoffSeed": 8,
+      "playoffSeed": 9,
       "group": "Western Conference",
-      "sourceRank": 8,
+      "sourceRank": 9,
       "rank": 16
     },
     {
@@ -228,6 +228,19 @@
       "rank": 17
     },
     {
+      "team": "San Jose Sharks",
+      "played": 41,
+      "wins": 20,
+      "losses": 18,
+      "otLosses": 3,
+      "goalDifference": -30,
+      "points": 43,
+      "playoffSeed": 10,
+      "group": "Western Conference",
+      "sourceRank": 10,
+      "rank": 18
+    },
+    {
       "team": "Boston Bruins",
       "played": 38,
       "wins": 20,
@@ -238,7 +251,7 @@
       "playoffSeed": 10,
       "group": "Eastern Conference",
       "sourceRank": 10,
-      "rank": 18
+      "rank": 19
     },
     {
       "team": "New York Rangers",
@@ -251,19 +264,6 @@
       "playoffSeed": 9,
       "group": "Eastern Conference",
       "sourceRank": 9,
-      "rank": 19
-    },
-    {
-      "team": "San Jose Sharks",
-      "played": 40,
-      "wins": 19,
-      "losses": 18,
-      "otLosses": 3,
-      "goalDifference": -31,
-      "points": 41,
-      "playoffSeed": 10,
-      "group": "Western Conference",
-      "sourceRank": 10,
       "rank": 20
     },
     {
@@ -333,16 +333,29 @@
     },
     {
       "team": "Los Angeles Kings",
-      "played": 35,
-      "wins": 15,
+      "played": 36,
+      "wins": 16,
       "losses": 17,
       "otLosses": 3,
-      "goalDifference": -7,
-      "points": 33,
+      "goalDifference": -3,
+      "points": 35,
       "playoffSeed": 13,
       "group": "Western Conference",
       "sourceRank": 13,
       "rank": 26
+    },
+    {
+      "team": "Calgary Flames",
+      "played": 39,
+      "wins": 15,
+      "losses": 20,
+      "otLosses": 4,
+      "goalDifference": -43,
+      "points": 34,
+      "playoffSeed": 14,
+      "group": "Western Conference",
+      "sourceRank": 14,
+      "rank": 27
     },
     {
       "team": "Detroit Red Wings",
@@ -355,7 +368,7 @@
       "playoffSeed": 14,
       "group": "Eastern Conference",
       "sourceRank": 14,
-      "rank": 27
+      "rank": 28
     },
     {
       "team": "Pittsburgh Penguins",
@@ -368,19 +381,6 @@
       "playoffSeed": 15,
       "group": "Eastern Conference",
       "sourceRank": 15,
-      "rank": 28
-    },
-    {
-      "team": "Calgary Flames",
-      "played": 38,
-      "wins": 14,
-      "losses": 20,
-      "otLosses": 4,
-      "goalDifference": -44,
-      "points": 32,
-      "playoffSeed": 14,
-      "group": "Western Conference",
-      "sourceRank": 14,
       "rank": 29
     },
     {
@@ -411,11 +411,11 @@
     },
     {
       "team": "Vancouver Canucks",
-      "played": 39,
+      "played": 40,
       "wins": 8,
-      "losses": 29,
+      "losses": 30,
       "otLosses": 2,
-      "goalDifference": -63,
+      "goalDifference": -64,
       "points": 18,
       "playoffSeed": 16,
       "group": "Western Conference",
