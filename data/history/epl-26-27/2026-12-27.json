@@ -1,7 +1,7 @@
 {
   "leagueId": "epl-26-27",
   "date": "2026-12-27",
-  "fetchedAt": "2026-12-27T15:13:26Z",
+  "fetchedAt": "2026-12-27T20:29:42Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
@@ -105,6 +105,20 @@
       "rank": 7
     },
     {
+      "team": "Chelsea",
+      "played": 17,
+      "wins": 8,
+      "draws": 2,
+      "losses": 7,
+      "goalsFor": 33,
+      "goalsAgainst": 30,
+      "goalDifference": 3,
+      "points": 26,
+      "group": "2026-27 English Premier League",
+      "sourceRank": 8,
+      "rank": 8
+    },
+    {
       "team": "Hull City",
       "played": 17,
       "wins": 6,
@@ -115,8 +129,8 @@
       "goalDifference": 6,
       "points": 25,
       "group": "2026-27 English Premier League",
-      "sourceRank": 8,
-      "rank": 8
+      "sourceRank": 9,
+      "rank": 9
     },
     {
       "team": "Newcastle United",
@@ -128,20 +142,6 @@
       "goalsAgainst": 23,
       "goalDifference": 3,
       "points": 25,
-      "group": "2026-27 English Premier League",
-      "sourceRank": 9,
-      "rank": 9
-    },
-    {
-      "team": "Chelsea",
-      "played": 16,
-      "wins": 7,
-      "draws": 2,
-      "losses": 7,
-      "goalsFor": 30,
-      "goalsAgainst": 29,
-      "goalDifference": 1,
-      "points": 23,
       "group": "2026-27 English Premier League",
       "sourceRank": 10,
       "rank": 10
@@ -176,13 +176,13 @@
     },
     {
       "team": "Nottingham Forest",
-      "played": 16,
+      "played": 17,
       "wins": 4,
       "draws": 6,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 17,
-      "goalsAgainst": 21,
-      "goalDifference": -4,
+      "goalsAgainst": 23,
+      "goalDifference": -6,
       "points": 18,
       "group": "2026-27 English Premier League",
       "sourceRank": 13,
@@ -218,17 +218,31 @@
     },
     {
       "team": "Coventry City",
-      "played": 16,
+      "played": 17,
       "wins": 5,
       "draws": 1,
-      "losses": 10,
-      "goalsFor": 17,
-      "goalsAgainst": 34,
-      "goalDifference": -17,
+      "losses": 11,
+      "goalsFor": 18,
+      "goalsAgainst": 37,
+      "goalDifference": -19,
       "points": 16,
       "group": "2026-27 English Premier League",
       "sourceRank": 16,
       "rank": 16
+    },
+    {
+      "team": "Manchester United",
+      "played": 17,
+      "wins": 3,
+      "draws": 5,
+      "losses": 9,
+      "goalsFor": 23,
+      "goalsAgainst": 35,
+      "goalDifference": -12,
+      "points": 14,
+      "group": "2026-27 English Premier League",
+      "sourceRank": 17,
+      "rank": 17
     },
     {
       "team": "Fulham",
@@ -241,8 +255,8 @@
       "goalDifference": -12,
       "points": 13,
       "group": "2026-27 English Premier League",
-      "sourceRank": 17,
-      "rank": 17
+      "sourceRank": 18,
+      "rank": 18
     },
     {
       "team": "Ipswich Town",
@@ -255,8 +269,8 @@
       "goalDifference": -17,
       "points": 13,
       "group": "2026-27 English Premier League",
-      "sourceRank": 18,
-      "rank": 18
+      "sourceRank": 19,
+      "rank": 19
     },
     {
       "team": "Crystal Palace",
@@ -268,20 +282,6 @@
       "goalsAgainst": 38,
       "goalDifference": -16,
       "points": 12,
-      "group": "2026-27 English Premier League",
-      "sourceRank": 19,
-      "rank": 19
-    },
-    {
-      "team": "Manchester United",
-      "played": 16,
-      "wins": 2,
-      "draws": 5,
-      "losses": 9,
-      "goalsFor": 21,
-      "goalsAgainst": 35,
-      "goalDifference": -14,
-      "points": 11,
       "group": "2026-27 English Premier League",
       "sourceRank": 20,
       "rank": 20
