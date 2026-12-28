@@ -1,7 +1,7 @@
 {
   "leagueId": "ncaab-championship-26-27",
   "date": "2026-12-28",
-  "fetchedAt": "2026-12-28T05:45:04Z",
+  "fetchedAt": "2026-12-28T18:50:09Z",
   "source": "espn",
   "metric": "rank",
   "seasonYear": 2027,
@@ -11,200 +11,200 @@
       "team": "Illinois Fighting Illini",
       "wins": 11,
       "losses": 1,
-      "points": 1488.0,
-      "group": "AP Top 25"
+      "points": 794.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 2,
       "team": "Texas Longhorns",
-      "wins": 12,
+      "wins": 13,
       "losses": 0,
-      "points": 1439.0,
-      "group": "AP Top 25"
+      "points": 771.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 3,
       "team": "Houston Cougars",
       "wins": 12,
       "losses": 1,
-      "points": 1304.0,
-      "group": "AP Top 25"
+      "points": 710.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 4,
-      "team": "LSU Tigers",
-      "wins": 11,
-      "losses": 0,
-      "points": 1273.0,
-      "group": "AP Top 25"
+      "team": "Michigan State Spartans",
+      "wins": 12,
+      "losses": 1,
+      "points": 658.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 5,
-      "team": "Michigan State Spartans",
-      "wins": 11,
-      "losses": 1,
-      "points": 1269.0,
-      "group": "AP Top 25"
+      "team": "Vanderbilt Commodores",
+      "wins": 13,
+      "losses": 0,
+      "points": 634.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 6,
-      "team": "Duke Blue Devils",
-      "wins": 10,
-      "losses": 2,
-      "points": 1164.0,
-      "group": "AP Top 25"
+      "team": "LSU Tigers",
+      "wins": 12,
+      "losses": 0,
+      "points": 623.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 7,
-      "team": "Virginia Cavaliers",
-      "wins": 12,
-      "losses": 1,
-      "points": 1066.0,
-      "group": "AP Top 25"
-    },
-    {
-      "rank": 8,
-      "team": "Vanderbilt Commodores",
-      "wins": 12,
-      "losses": 0,
-      "points": 1056.0,
-      "group": "AP Top 25"
+      "team": "Duke Blue Devils",
+      "wins": 11,
+      "losses": 2,
+      "points": 605.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 8,
       "team": "Florida Gators",
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
-      "points": 1056.0,
-      "group": "AP Top 25"
+      "points": 567.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 9,
+      "team": "Virginia Cavaliers",
+      "wins": 12,
+      "losses": 1,
+      "points": 563.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 10,
-      "team": "UCLA Bruins",
+      "team": "Arizona Wildcats",
       "wins": 11,
-      "losses": 1,
-      "points": 978.0,
-      "group": "AP Top 25"
+      "losses": 2,
+      "points": 516.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 11,
-      "team": "Arizona Wildcats",
-      "wins": 10,
-      "losses": 2,
-      "points": 914.0,
-      "group": "AP Top 25"
+      "team": "UCLA Bruins",
+      "wins": 12,
+      "losses": 1,
+      "points": 473.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 12,
-      "team": "Kansas Jayhawks",
-      "wins": 10,
-      "losses": 2,
-      "points": 831.0,
-      "group": "AP Top 25"
+      "team": "Indiana Hoosiers",
+      "wins": 14,
+      "losses": 0,
+      "points": 452.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 13,
-      "team": "Indiana Hoosiers",
-      "wins": 13,
-      "losses": 0,
-      "points": 830.0,
-      "group": "AP Top 25"
+      "team": "Kansas Jayhawks",
+      "wins": 11,
+      "losses": 2,
+      "points": 450.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 14,
       "team": "St. John's Red Storm",
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
-      "points": 678.0,
-      "group": "AP Top 25"
+      "points": 385.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 15,
       "team": "USC Trojans",
-      "wins": 12,
+      "wins": 13,
       "losses": 1,
-      "points": 671.0,
-      "group": "AP Top 25"
+      "points": 339.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 16,
-      "team": "Texas Tech Red Raiders",
-      "wins": 9,
-      "losses": 2,
-      "points": 549.0,
-      "group": "AP Top 25"
+      "team": "Nebraska Cornhuskers",
+      "wins": 12,
+      "losses": 1,
+      "points": 285.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 17,
-      "team": "Utah State Aggies",
-      "wins": 11,
+      "team": "Ole Miss Rebels",
+      "wins": 12,
       "losses": 1,
-      "points": 535.0,
-      "group": "AP Top 25"
+      "points": 253.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 18,
       "team": "Miami Hurricanes",
-      "wins": 10,
+      "wins": 11,
       "losses": 3,
-      "points": 419.0,
-      "group": "AP Top 25"
+      "points": 231.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 19,
-      "team": "Ole Miss Rebels",
-      "wins": 11,
-      "losses": 1,
-      "points": 404.0,
-      "group": "AP Top 25"
+      "team": "UConn Huskies",
+      "wins": 9,
+      "losses": 4,
+      "points": 216.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 20,
-      "team": "Nebraska Cornhuskers",
-      "wins": 12,
-      "losses": 1,
-      "points": 372.0,
-      "group": "AP Top 25"
+      "team": "Texas Tech Red Raiders",
+      "wins": 9,
+      "losses": 3,
+      "points": 205.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 21,
-      "team": "UConn Huskies",
-      "wins": 8,
-      "losses": 4,
-      "points": 330.0,
-      "group": "AP Top 25"
+      "team": "West Virginia Mountaineers",
+      "wins": 12,
+      "losses": 2,
+      "points": 203.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 22,
-      "team": "West Virginia Mountaineers",
-      "wins": 11,
-      "losses": 2,
-      "points": 300.0,
-      "group": "AP Top 25"
+      "team": "Texas A&M Aggies",
+      "wins": 12,
+      "losses": 1,
+      "points": 149.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 23,
-      "team": "Texas A&M Aggies",
+      "team": "Utah State Aggies",
       "wins": 11,
-      "losses": 1,
-      "points": 217.0,
-      "group": "AP Top 25"
+      "losses": 2,
+      "points": 82.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 24,
-      "team": "Tennessee Volunteers",
+      "team": "Kentucky Wildcats",
       "wins": 10,
       "losses": 3,
-      "points": 74.0,
-      "group": "AP Top 25"
+      "points": 47.0,
+      "group": "Coaches Poll"
     },
     {
       "rank": 25,
-      "team": "Kentucky Wildcats",
-      "wins": 9,
+      "team": "Tennessee Volunteers",
+      "wins": 10,
       "losses": 3,
-      "points": 65.0,
-      "group": "AP Top 25"
+      "points": 42.0,
+      "group": "Coaches Poll"
     }
   ]
 }
