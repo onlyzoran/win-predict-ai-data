@@ -1,21 +1,21 @@
 {
   "leagueId": "epl-26-27",
-  "date": "2026-12-27",
-  "fetchedAt": "2026-12-27T20:29:42Z",
+  "date": "2026-12-28",
+  "fetchedAt": "2026-12-28T05:45:01Z",
   "source": "espn",
   "metric": "points",
   "seasonYear": 2026,
   "standings": [
     {
       "team": "Arsenal",
-      "played": 16,
+      "played": 17,
       "wins": 11,
-      "draws": 4,
+      "draws": 5,
       "losses": 1,
-      "goalsFor": 28,
-      "goalsAgainst": 14,
+      "goalsFor": 29,
+      "goalsAgainst": 15,
       "goalDifference": 14,
-      "points": 37,
+      "points": 38,
       "group": "2026-27 English Premier League",
       "sourceRank": 1,
       "rank": 1
@@ -259,6 +259,20 @@
       "rank": 18
     },
     {
+      "team": "Crystal Palace",
+      "played": 17,
+      "wins": 3,
+      "draws": 4,
+      "losses": 10,
+      "goalsFor": 23,
+      "goalsAgainst": 39,
+      "goalDifference": -16,
+      "points": 13,
+      "group": "2026-27 English Premier League",
+      "sourceRank": 19,
+      "rank": 19
+    },
+    {
       "team": "Ipswich Town",
       "played": 17,
       "wins": 3,
@@ -268,20 +282,6 @@
       "goalsAgainst": 35,
       "goalDifference": -17,
       "points": 13,
-      "group": "2026-27 English Premier League",
-      "sourceRank": 19,
-      "rank": 19
-    },
-    {
-      "team": "Crystal Palace",
-      "played": 16,
-      "wins": 3,
-      "draws": 3,
-      "losses": 10,
-      "goalsFor": 22,
-      "goalsAgainst": 38,
-      "goalDifference": -16,
-      "points": 12,
       "group": "2026-27 English Premier League",
       "sourceRank": 20,
       "rank": 20
