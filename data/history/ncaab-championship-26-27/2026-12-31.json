@@ -1,0 +1,210 @@
+{
+  "leagueId": "ncaab-championship-26-27",
+  "date": "2026-12-31",
+  "fetchedAt": "2026-12-31T05:51:16Z",
+  "source": "espn",
+  "metric": "rank",
+  "seasonYear": 2027,
+  "standings": [
+    {
+      "rank": 1,
+      "team": "Illinois Fighting Illini",
+      "wins": 11,
+      "losses": 1,
+      "points": 794.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 2,
+      "team": "Texas Longhorns",
+      "wins": 13,
+      "losses": 0,
+      "points": 771.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 3,
+      "team": "Houston Cougars",
+      "wins": 12,
+      "losses": 1,
+      "points": 710.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 4,
+      "team": "Michigan State Spartans",
+      "wins": 12,
+      "losses": 1,
+      "points": 658.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 5,
+      "team": "Vanderbilt Commodores",
+      "wins": 13,
+      "losses": 0,
+      "points": 634.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 6,
+      "team": "LSU Tigers",
+      "wins": 12,
+      "losses": 0,
+      "points": 623.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 7,
+      "team": "Duke Blue Devils",
+      "wins": 11,
+      "losses": 2,
+      "points": 605.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 8,
+      "team": "Florida Gators",
+      "wins": 11,
+      "losses": 2,
+      "points": 567.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 9,
+      "team": "Virginia Cavaliers",
+      "wins": 12,
+      "losses": 1,
+      "points": 563.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 10,
+      "team": "Arizona Wildcats",
+      "wins": 11,
+      "losses": 2,
+      "points": 516.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 11,
+      "team": "UCLA Bruins",
+      "wins": 12,
+      "losses": 1,
+      "points": 473.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 12,
+      "team": "Indiana Hoosiers",
+      "wins": 14,
+      "losses": 0,
+      "points": 452.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 13,
+      "team": "Kansas Jayhawks",
+      "wins": 11,
+      "losses": 2,
+      "points": 450.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 14,
+      "team": "St. John's Red Storm",
+      "wins": 12,
+      "losses": 2,
+      "points": 385.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 15,
+      "team": "USC Trojans",
+      "wins": 13,
+      "losses": 1,
+      "points": 339.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 16,
+      "team": "Nebraska Cornhuskers",
+      "wins": 12,
+      "losses": 1,
+      "points": 285.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 17,
+      "team": "Ole Miss Rebels",
+      "wins": 12,
+      "losses": 1,
+      "points": 253.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 18,
+      "team": "Miami Hurricanes",
+      "wins": 11,
+      "losses": 3,
+      "points": 231.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 19,
+      "team": "UConn Huskies",
+      "wins": 9,
+      "losses": 4,
+      "points": 216.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 20,
+      "team": "Texas Tech Red Raiders",
+      "wins": 9,
+      "losses": 3,
+      "points": 205.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 21,
+      "team": "West Virginia Mountaineers",
+      "wins": 12,
+      "losses": 2,
+      "points": 203.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 22,
+      "team": "Texas A&M Aggies",
+      "wins": 12,
+      "losses": 1,
+      "points": 149.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 23,
+      "team": "Utah State Aggies",
+      "wins": 11,
+      "losses": 2,
+      "points": 82.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 24,
+      "team": "Kentucky Wildcats",
+      "wins": 10,
+      "losses": 3,
+      "points": 47.0,
+      "group": "Coaches Poll"
+    },
+    {
+      "rank": 25,
+      "team": "Tennessee Volunteers",
+      "wins": 10,
+      "losses": 3,
+      "points": 42.0,
+      "group": "Coaches Poll"
+    }
+  ]
+}
